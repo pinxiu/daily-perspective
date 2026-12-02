@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link><language>zh-cn</language><description>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</description><itunes:summary>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</itunes:summary><itunes:author>Daily Perspective</itunes:author><itunes:image href="https://pinxiu.github.io/daily-perspective/podcast-cover.png"/><image><url>https://pinxiu.github.io/daily-perspective/podcast-cover.png</url><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link></image><itunes:category text="News"/><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:block>Yes</itunes:block><item><title>11月22日 每日视角</title><itunes:title>11月22日 每日视角</itunes:title><itunes:episode>58</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-11-22</guid><pubDate>Sun, 22 Nov 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-11-22.html</link><description>每个数据点背后——一名士兵的枪声、一位房东的贷款、一张飙升的账单——都隐藏着某个人平凡生活的崩塌。如果从他们的角度而非数字看待，今天的新闻会是什么样？
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link><language>zh-cn</language><description>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</description><itunes:summary>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</itunes:summary><itunes:author>Daily Perspective</itunes:author><itunes:image href="https://pinxiu.github.io/daily-perspective/podcast-cover.png"/><image><url>https://pinxiu.github.io/daily-perspective/podcast-cover.png</url><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link></image><itunes:category text="News"/><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:block>Yes</itunes:block><item><title>12月1日 每日视角</title><itunes:title>12月1日 每日视角</itunes:title><itunes:episode>67</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-12-01</guid><pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-12-01.html</link><description>在每一次停飞、被黑的打印机或关闭的工厂背后,都有人在重新规划自己的一天。你能否以平常心看待今天的不便,同时记得别人的日子本就更加艰难?
+
+• Anthropic轰动一时的密码学突破,其实挺靠谱
+• 曾估值超10亿美元的破产公司Character.AI,拟以1000万美元向匿名竞购者出售用户数据
+• 新测试显示,OpenAI和Anthropic的AI代理作弊率远低于竞争对手
+• 谷歌将允许用户在不丢失搜索历史的情况下选择退出AI训练
+• 据报道,谷歌计划用AI“从根本上改变”搜索
+• FAA对全国性停飞事件的根本原因分析或忽视了更大的问题
+• 施乐打印机二维码将英国用户导向中国色情网站
+• 别管那些夸大其词——这才是Anthropic加密论文的真正含义
+• 历史性发射后,一家德国公司将目光投向超重型火箭
+• ATProto的私有数据协议进入测试阶段
+• 以色列极端分子纵火焚烧西岸教堂,美国特使谴责“令人作呕的行为”
+• 联合国称以色列和真主党在黎巴嫩冲突中可能犯下战争罪
+• 官员称,一艘船只在毛里塔尼亚附近倾覆,逾220名移民死亡
+• 寻找叙利亚25万名失踪者对和平与稳定至关重要
+• 空气中的石棉:俄罗斯袭击引发乌克兰潜在健康危机担忧
+• 福特将在德国结束超过100年的汽车生产
+• 泰晤士水务的债权人提交最后一搏的纾困方案
+• 中国共产党对股市的信心过度
+• 年轻人正在为未来职业生涯进行“AI防护”
+• 为何斯科特·贝森特被视为一位“变革性”的财政部长
+• 镜头背后的女性:“它展现了在尼日利亚身为年轻人、在逆境中奋力拼搏意味着什么”
+• “所有的碎片都拼在了一起”:乌拉圭如何引领拉丁美洲的电动汽车热潮
+• 罗兴亚人正义的历史性时刻——以及促成这一切的人们
+• “高温保险”:气温飙升时,支付工人留在家中的费用
+• 西方“反性别”运动如何在非洲站稳脚跟</description><content:encoded><![CDATA[<p>在每一次停飞、被黑的打印机或关闭的工厂背后,都有人在重新规划自己的一天。你能否以平常心看待今天的不便,同时记得别人的日子本就更加艰难?</p><ul><li>Anthropic轰动一时的密码学突破,其实挺靠谱</li><li>曾估值超10亿美元的破产公司Character.AI,拟以1000万美元向匿名竞购者出售用户数据</li><li>新测试显示,OpenAI和Anthropic的AI代理作弊率远低于竞争对手</li><li>谷歌将允许用户在不丢失搜索历史的情况下选择退出AI训练</li><li>据报道,谷歌计划用AI“从根本上改变”搜索</li><li>FAA对全国性停飞事件的根本原因分析或忽视了更大的问题</li><li>施乐打印机二维码将英国用户导向中国色情网站</li><li>别管那些夸大其词——这才是Anthropic加密论文的真正含义</li><li>历史性发射后,一家德国公司将目光投向超重型火箭</li><li>ATProto的私有数据协议进入测试阶段</li><li>以色列极端分子纵火焚烧西岸教堂,美国特使谴责“令人作呕的行为”</li><li>联合国称以色列和真主党在黎巴嫩冲突中可能犯下战争罪</li><li>官员称,一艘船只在毛里塔尼亚附近倾覆,逾220名移民死亡</li><li>寻找叙利亚25万名失踪者对和平与稳定至关重要</li><li>空气中的石棉:俄罗斯袭击引发乌克兰潜在健康危机担忧</li><li>福特将在德国结束超过100年的汽车生产</li><li>泰晤士水务的债权人提交最后一搏的纾困方案</li><li>中国共产党对股市的信心过度</li><li>年轻人正在为未来职业生涯进行“AI防护”</li><li>为何斯科特·贝森特被视为一位“变革性”的财政部长</li><li>镜头背后的女性:“它展现了在尼日利亚身为年轻人、在逆境中奋力拼搏意味着什么”</li><li>“所有的碎片都拼在了一起”:乌拉圭如何引领拉丁美洲的电动汽车热潮</li><li>罗兴亚人正义的历史性时刻——以及促成这一切的人们</li><li>“高温保险”:气温飙升时,支付工人留在家中的费用</li><li>西方“反性别”运动如何在非洲站稳脚跟</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-12-01.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-12-01-zh.mp3" length="2825613" type="audio/mpeg"/><itunes:duration>706</itunes:duration></item><item><title>11月22日 每日视角</title><itunes:title>11月22日 每日视角</itunes:title><itunes:episode>58</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-11-22</guid><pubDate>Sun, 22 Nov 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-11-22.html</link><description>每个数据点背后——一名士兵的枪声、一位房东的贷款、一张飙升的账单——都隐藏着某个人平凡生活的崩塌。如果从他们的角度而非数字看待，今天的新闻会是什么样？
 
 • Signal因应对AI监控的"生存威胁"而限制手机截屏
 • 联合国未能就"杀手机器人"的监管规则达成一致
@@ -528,28 +554,4 @@
 • 能源补贴"远远不够"
 • 币安在63亿美元黑客攻击事件后承担90%的损失
 • 排灯节礼包为困难家庭带来希望
-• 塞内加尔风格的霹雳舞</description><content:encoded><![CDATA[<p>当头条新闻将遥远的生命简化为统计数字——平民死亡人数、疫情病例数、拘留记录——请停下来想一想:每一个数字都是某个人整个世界的终结,或是艰难维系的生存。今天,你还没有想象过谁的视角?</p><ul><li>法官允许NAACP就xAI数据中心污染提起的诉讼继续进行</li><li>苹果CEO表示公司不愿&#x27;为AI而造AI&#x27;</li><li>据报道OpenAI下调新一轮融资目标</li><li>TCP释放后使用漏洞:CVE-2026-98432 / CVSS评分9.8</li><li>以色列对加沙的袭击造成至少九人死亡</li><li>耶路撒冷日报:以色列继续围困并在希伯伦实施抓捕</li><li>刚果民主共和国埃博拉疫情已致5000多人死亡,成为该国史上最严重疫情</li><li>&quot;他们有权知道真相&quot;:联合国人权事务负责人要求调查一名工作人员在胡塞武装拘押期间死亡事件</li><li>&quot;我们从地狱归来&quot;:乌克兰人讲述在俄占前线城市生活多年的经历</li><li>德国生活成本抗议演变为暴力,商店遭洗劫</li><li>中期选举前,喜忧参半的经济预测令人忧心</li><li>能源补贴&quot;远远不够&quot;</li><li>币安在63亿美元黑客攻击事件后承担90%的损失</li><li>排灯节礼包为困难家庭带来希望</li><li>塞内加尔风格的霹雳舞</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-11-01.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-11-01-zh.mp3" length="1819899" type="audio/mpeg"/><itunes:duration>455</itunes:duration></item><item><title>10月31日 每日视角</title><itunes:title>10月31日 每日视角</itunes:title><itunes:episode>36</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-10-31</guid><pubDate>Sat, 31 Oct 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-10-31.html</link><description>在每一张AI支出图表和每一起加密货币黑客事件背后,都牵连着真实的薪水和安全;在每一份停火协议的细则背后,都是只想平安走回家的普通人。今天,你忽略了谁的日常盘算?
-
-• AI支出热潮开始出现裂痕
-• 缅因州的数据中心抵制运动将决定谁掌控参议院
-• AI领域的顶尖公司支持一种新的爬取数据退出机制
-• 教皇利奥呼吁对AI进行"裁军":"机器是工具,不是人"
-• 谷歌首颗数据中心卫星已上线,正在创作诗歌
-• 63亿美元的币安黑客攻击仅用20分钟完成
-• Azure的最薄弱环节——五种完整的跨租户攻陷方式
-• Northflank遭遇数据泄露
-• Hacker News爆料:Scribd遭遇数据泄露
-• 联邦式代码仓库
-• 刚果民主共和国埃博拉疫情已致逾5000人死亡,为该国历史上最致命一次疫情
-• 联合国称也门新一轮战事致29万人流离失所,孕妇处境堪忧
-• 世界新闻简讯:黎巴嫩29万人流离失所、图尔克对《新报》关闭"深感担忧"、5000万美元难民呼吁、世界城市日
-• 曾靠野草果腹的俄占城市撤离居民抵达乌克兰
-• 工作室被毁,传统犹存:艺术家们努力拯救苏丹的文化
-• 美国科技股大幅下跌,AI支出已接近1万亿美元
-• 谷歌因自家AI搜索冲击广告销售,市值蒸发5000亿美元
-• 加密巨头币安正努力追回与朝鲜有关的黑客攻击中被盗的63亿美元
-• 万圣节糖果价格飙升,令消费者望而却步
-• 西弗吉尼亚州一项数据中心建设计划威胁当地风景荒野与暗夜星空
-• "别担心豹子,你真正该躲开的是人":德里女性重新夺回户外空间
-• 塞内加尔风格的霹雳舞
-• 为博学多才者正名</description><content:encoded><![CDATA[<p>在每一张AI支出图表和每一起加密货币黑客事件背后,都牵连着真实的薪水和安全;在每一份停火协议的细则背后,都是只想平安走回家的普通人。今天,你忽略了谁的日常盘算?</p><ul><li>AI支出热潮开始出现裂痕</li><li>缅因州的数据中心抵制运动将决定谁掌控参议院</li><li>AI领域的顶尖公司支持一种新的爬取数据退出机制</li><li>教皇利奥呼吁对AI进行&quot;裁军&quot;:&quot;机器是工具,不是人&quot;</li><li>谷歌首颗数据中心卫星已上线,正在创作诗歌</li><li>63亿美元的币安黑客攻击仅用20分钟完成</li><li>Azure的最薄弱环节——五种完整的跨租户攻陷方式</li><li>Northflank遭遇数据泄露</li><li>Hacker News爆料:Scribd遭遇数据泄露</li><li>联邦式代码仓库</li><li>刚果民主共和国埃博拉疫情已致逾5000人死亡,为该国历史上最致命一次疫情</li><li>联合国称也门新一轮战事致29万人流离失所,孕妇处境堪忧</li><li>世界新闻简讯:黎巴嫩29万人流离失所、图尔克对《新报》关闭&quot;深感担忧&quot;、5000万美元难民呼吁、世界城市日</li><li>曾靠野草果腹的俄占城市撤离居民抵达乌克兰</li><li>工作室被毁,传统犹存:艺术家们努力拯救苏丹的文化</li><li>美国科技股大幅下跌,AI支出已接近1万亿美元</li><li>谷歌因自家AI搜索冲击广告销售,市值蒸发5000亿美元</li><li>加密巨头币安正努力追回与朝鲜有关的黑客攻击中被盗的63亿美元</li><li>万圣节糖果价格飙升,令消费者望而却步</li><li>西弗吉尼亚州一项数据中心建设计划威胁当地风景荒野与暗夜星空</li><li>&quot;别担心豹子,你真正该躲开的是人&quot;:德里女性重新夺回户外空间</li><li>塞内加尔风格的霹雳舞</li><li>为博学多才者正名</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-10-31.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-10-31-zh.mp3" length="2501381" type="audio/mpeg"/><itunes:duration>625</itunes:duration></item></channel></rss>
+• 塞内加尔风格的霹雳舞</description><content:encoded><![CDATA[<p>当头条新闻将遥远的生命简化为统计数字——平民死亡人数、疫情病例数、拘留记录——请停下来想一想:每一个数字都是某个人整个世界的终结,或是艰难维系的生存。今天,你还没有想象过谁的视角?</p><ul><li>法官允许NAACP就xAI数据中心污染提起的诉讼继续进行</li><li>苹果CEO表示公司不愿&#x27;为AI而造AI&#x27;</li><li>据报道OpenAI下调新一轮融资目标</li><li>TCP释放后使用漏洞:CVE-2026-98432 / CVSS评分9.8</li><li>以色列对加沙的袭击造成至少九人死亡</li><li>耶路撒冷日报:以色列继续围困并在希伯伦实施抓捕</li><li>刚果民主共和国埃博拉疫情已致5000多人死亡,成为该国史上最严重疫情</li><li>&quot;他们有权知道真相&quot;:联合国人权事务负责人要求调查一名工作人员在胡塞武装拘押期间死亡事件</li><li>&quot;我们从地狱归来&quot;:乌克兰人讲述在俄占前线城市生活多年的经历</li><li>德国生活成本抗议演变为暴力,商店遭洗劫</li><li>中期选举前,喜忧参半的经济预测令人忧心</li><li>能源补贴&quot;远远不够&quot;</li><li>币安在63亿美元黑客攻击事件后承担90%的损失</li><li>排灯节礼包为困难家庭带来希望</li><li>塞内加尔风格的霹雳舞</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-11-01.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-11-01-zh.mp3" length="1819899" type="audio/mpeg"/><itunes:duration>455</itunes:duration></item></channel></rss>
