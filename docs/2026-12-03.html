@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Perspective, 2026-12-03</title>
+<link rel="alternate" type="application/rss+xml" title="Daily Perspective" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F4F1; --ink:#1E2830; --muted:#5B6770; --rule:#D5DAD6; --link:#1E2830;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --zh:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#151B20;--ink:#E4E8EA;--muted:#9AA6AE;--rule:#2C353C;--link:#E4E8EA;}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 var(--serif)}
+main{max-width:48rem;margin:0 auto;padding:3.5rem 1.25rem 4rem}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.date{font:500 .95rem/1.4 var(--sans);color:var(--muted);margin:0 0 1.25rem}
+.bi{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;align-items:start}
+.bi>*,.bi>p.overview{margin:0}
+div.bi:has(>.overview){margin-bottom:1.25rem}
+.zh{font-family:var(--zh)}
+@media (max-width:640px){.bi{grid-template-columns:1fr;row-gap:.3rem}}
+.reflection{font:400 clamp(1.35rem,3.6vw,2.1rem)/1.35 var(--serif);font-style:italic;
+  margin:0;letter-spacing:-.005em;text-wrap:balance}
+header{margin:0 0 3rem}
+.reflection.empty{font-style:normal}
+section{margin:0 0 3rem;padding-left:1.1rem;border-left:3px solid var(--accent)}
+h2{font:600 1.15rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+h2 .zh-name{font-weight:400;color:var(--muted);margin-left:.5rem;font-size:.9em}
+.overview{margin:0 0 1.25rem;color:var(--ink)}
+ol{list-style:none;margin:0;padding:0}
+li{margin:0 0 1.35rem}
+.title{font:600 1.05rem/1.45 var(--sans);margin:0}
+.title-zh{font:600 1.05rem/1.45 var(--zh);margin:0;color:var(--ink)}
+.source{font:400 .85rem/1.4 var(--sans);color:var(--muted);margin:.15rem 0 .35rem}
+.why{margin:0}
+.lens{margin:.35rem 0 0;color:var(--muted);font-style:italic}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin:1.5rem 0 0;font:500 .9rem/1.4 var(--sans)}
+.controls[hidden],.say[hidden]{display:none}
+button,select{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.3rem .85rem;cursor:pointer}
+button:hover,select:hover{border-color:var(--muted)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.say{font:500 .8rem/1.3 var(--sans);padding:.2rem .7rem;margin-top:.5rem;color:var(--accent);border-color:var(--accent)}
+.say[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+audio{display:block;width:100%;max-width:26rem;height:2.25rem;margin:.5rem 0 .25rem}
+#briefing{flex:1 1 100%;max-width:none;margin:0}
+#briefing[hidden],#say-all[hidden]{display:none}
+#briefing.docked{position:fixed;z-index:10;left:50%;transform:translateX(-50%);
+  bottom:calc(.75rem + env(safe-area-inset-bottom, 0px));width:min(46rem,calc(100% - 1.5rem));
+  height:3rem;border-radius:999px;background:var(--paper);box-shadow:0 4px 18px rgba(0,0,0,.18)}
+body.has-dock main{padding-bottom:6rem}
+footer{border-top:1px solid var(--rule);padding-top:1.5rem;font:400 .9rem/1.6 var(--sans);color:var(--muted)}
+footer h2{color:var(--ink);font-size:.95rem}
+.archive{display:flex;flex-wrap:wrap;gap:.25rem 1rem;padding:0;margin:0;list-style:none}
+.archive li{margin:0}
+.archive a{color:var(--muted)}
+nav.days{display:flex;justify-content:space-between;gap:1rem;margin:.25rem 0 1rem;font:500 .9rem/1.4 var(--sans)}
+nav.days a{color:var(--muted)}
+@media (max-width:480px){main{padding-top:2.25rem}section{padding-left:.85rem}}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Perspective">
+<meta name="theme-color" content="#F2F4F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151B20" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<main data-day="2026-12-03">
+<header>
+<p class="date">Thursday, December 3, 2026</p>
+<nav class="days" aria-label="Other days"><a href="2026-12-01.html" rel="prev">&larr; Tue, Dec 1</a><span></span></nav>
+<div class="bi"><p class="reflection">Power without accountability—whether in boardrooms, cartels, or algorithms—eventually meets its limits. Who&#x27;s watching the systems you trust, and whose lives bear the cost when oversight fails?</p><p class="reflection zh">没有问责的权力——无论存在于董事会、卡特尔还是算法之中——终将遭遇其极限。谁在监督你所信赖的系统？当监督失效时，又是谁的生活要为此付出代价？</p></div>
+<div class="controls" hidden>
+<script type="application/json" id="audio-at">{"en":{"top":0.0,"ai":14.79,"s0-0":53.49,"s0-1":80.04,"s0-2":108.65,"s0-3":134.69,"s0-4":164.76,"tech":192.63,"s1-0":220.2,"s1-1":249.15,"s1-2":276.26,"s1-3":297.46,"s1-4":322.95,"world":349.37,"s2-0":352.06,"s2-1":357.91,"s2-2":363.95,"s2-3":369.98,"s2-4":376.41,"economy":382.15,"s3-0":406.38,"s3-1":430.29,"s3-2":456.29,"s3-3":483.8,"s3-4":510.67,"perspective":536.73,"s4-0":560.49,"s4-1":587.12,"s4-2":612.37,"s4-3":634.95,"s4-4":655.33},"zh":{"top":0.0,"ai":15.12,"s0-0":47.58,"s0-1":70.63,"s0-2":96.88,"s0-3":116.06,"s0-4":137.28,"tech":160.23,"s1-0":186.91,"s1-1":211.34,"s1-2":231.47,"s1-3":250.47,"s1-4":271.67,"world":296.44,"s2-0":299.27,"s2-1":304.83,"s2-2":310.11,"s2-3":315.49,"s2-4":321.36,"economy":326.5,"s3-0":351.84,"s3-1":372.93,"s3-2":396.05,"s3-3":423.74,"s3-4":448.95,"perspective":475.69,"s4-0":498.85,"s4-1":524.96,"s4-2":550.89,"s4-3":571.54,"s4-4":593.84}}</script>
+</div>
+</header>
+<section style="--accent:#2F6690" aria-labelledby="h-ai" data-id="ai" data-en="AI. The day&#x27;s biggest AI story is Nvidia CEO Jensen Huang&#x27;s bruising 12-hour congressional testimony, where he admitted to chip diversion to China and political pressure on Nvidia&#x27;s board — fueling Bernie Sanders&#x27; call for emergency AI regulation. Elsewhere, companies are grappling with real-world AI integration: Meta tightens rules on undisclosed AI content, Anthropic&#x27;s Claude moves on-premises for enterprise customers, and security researchers flag a new class of AI-driven cyberattacks." data-zh="人工智能。今日最大的AI新闻是英伟达CEO黄仁勋经历了长达12小时、令人身心俱疲的国会质询，他承认了向中国转移芯片以及董事会受到政治施压的事实——这促使伯尼·桑德斯呼吁对AI进行紧急监管。与此同时，各公司正在应对AI实际落地的问题：Meta收紧了对未标注AI内容的规定，Anthropic的Claude面向企业客户推出本地部署版本，安全研究人员则警示一类新型的AI驱动网络攻击正在出现。">
+<h2 id="h-ai">AI <span class="zh-name">人工智能</span></h2>
+<div class="bi"><p class="overview">The day&#x27;s biggest AI story is Nvidia CEO Jensen Huang&#x27;s bruising 12-hour congressional testimony, where he admitted to chip diversion to China and political pressure on Nvidia&#x27;s board — fueling Bernie Sanders&#x27; call for emergency AI regulation. Elsewhere, companies are grappling with real-world AI integration: Meta tightens rules on undisclosed AI content, Anthropic&#x27;s Claude moves on-premises for enterprise customers, and security researchers flag a new class of AI-driven cyberattacks.</p><p class="overview zh">今日最大的AI新闻是英伟达CEO黄仁勋经历了长达12小时、令人身心俱疲的国会质询，他承认了向中国转移芯片以及董事会受到政治施压的事实——这促使伯尼·桑德斯呼吁对AI进行紧急监管。与此同时，各公司正在应对AI实际落地的问题：Meta收紧了对未标注AI内容的规定，Anthropic的Claude面向企业客户推出本地部署版本，安全研究人员则警示一类新型的AI驱动网络攻击正在出现。</p></div>
+<ol>
+<li data-id="s0-0" data-en="Nvidia CEO Jensen Huang’s hearing in a word: Yikes. A major chipmaker CEO admitting under oath to circumventing export controls to China, plus alleged political interference in corporate governance, is a serious policy and national security story. Workers and investors in the AI supply chain, and US-China policy makers, are most affected by the fallout." data-zh="一句话总结英伟达CEO黄仁勋的听证会：天哪。一位大型芯片制造商CEO在宣誓作证时承认规避对华出口管制，并涉嫌存在公司治理中的政治干预，这是一个严重的政策与国家安全议题。AI供应链中的工人和投资者，以及中美政策制定者，受此事件影响最大。">
+<div class="bi">
+<p class="title"><a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/">Nvidia CEO Jensen Huang’s hearing in a word: Yikes</a></p>
+<p class="title-zh">一句话总结英伟达CEO黄仁勋的听证会：天哪</p>
+</div>
+<p class="source">AI News &amp; Artificial Intelligence | TechCrunch</p>
+<div class="bi"><p class="why">A major chipmaker CEO admitting under oath to circumventing export controls to China, plus alleged political interference in corporate governance, is a serious policy and national security story.</p><p class="why zh">一位大型芯片制造商CEO在宣誓作证时承认规避对华出口管制，并涉嫌存在公司治理中的政治干预，这是一个严重的政策与国家安全议题。</p></div>
+<div class="bi"><p class="lens">Workers and investors in the AI supply chain, and US-China policy makers, are most affected by the fallout.</p><p class="lens zh">AI供应链中的工人和投资者，以及中美政策制定者，受此事件影响最大。</p></div>
+</li>
+<li data-id="s0-1" data-en="Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’. A sitting US senator calling AI a &#x27;national emergency&#x27; signals growing political urgency for regulation, right as industry leaders face scrutiny in Congress. Workers worried about AI&#x27;s labor impact may feel their concerns are finally reaching lawmakers, though concrete action remains uncertain." data-zh="伯尼·桑德斯宣称AI构成“国家紧急状态”，呼吁国会“防止人类遭遇灾难”。一位在任美国参议员将AI称为“国家紧急状态”，这表明监管的政治紧迫性正在上升，恰逢行业领袖在国会接受质询之际。担忧AI对就业冲击的劳动者或许会感到，他们的担忧终于传达到了立法者耳中，尽管具体行动仍不确定。">
+<div class="bi">
+<p class="title"><a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/">Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</a></p>
+<p class="title-zh">伯尼·桑德斯宣称AI构成“国家紧急状态”，呼吁国会“防止人类遭遇灾难”</p>
+</div>
+<p class="source">AI News &amp; Artificial Intelligence | TechCrunch</p>
+<div class="bi"><p class="why">A sitting US senator calling AI a &#x27;national emergency&#x27; signals growing political urgency for regulation, right as industry leaders face scrutiny in Congress.</p><p class="why zh">一位在任美国参议员将AI称为“国家紧急状态”，这表明监管的政治紧迫性正在上升，恰逢行业领袖在国会接受质询之际。</p></div>
+<div class="bi"><p class="lens">Workers worried about AI&#x27;s labor impact may feel their concerns are finally reaching lawmakers, though concrete action remains uncertain.</p><p class="lens zh">担忧AI对就业冲击的劳动者或许会感到，他们的担忧终于传达到了立法者耳中，尽管具体行动仍不确定。</p></div>
+</li>
+<li data-id="s0-2" data-en="Instagram bans ‘unlabeled realistic AI content’ from recommendations. Meta&#x27;s move to restrict unlabeled realistic AI content from recommendations is a concrete step toward reducing AI-fueled misinformation on major platforms. Everyday social media users who&#x27;ve struggled to distinguish real from AI-generated content stand to benefit most." data-zh="Instagram禁止将“未标注的逼真AI内容”纳入推荐。Meta限制未标注的逼真AI内容进入推荐系统，是在主要平台上减少AI驱动虚假信息的一项切实举措。难以分辨真实内容与AI生成内容的普通社交媒体用户将从中受益最大。">
+<div class="bi">
+<p class="title"><a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked">Instagram bans ‘unlabeled realistic AI content’ from recommendations</a></p>
+<p class="title-zh">Instagram禁止将“未标注的逼真AI内容”纳入推荐</p>
+</div>
+<p class="source">AI | The Verge</p>
+<div class="bi"><p class="why">Meta&#x27;s move to restrict unlabeled realistic AI content from recommendations is a concrete step toward reducing AI-fueled misinformation on major platforms.</p><p class="why zh">Meta限制未标注的逼真AI内容进入推荐系统，是在主要平台上减少AI驱动虚假信息的一项切实举措。</p></div>
+<div class="bi"><p class="lens">Everyday social media users who&#x27;ve struggled to distinguish real from AI-generated content stand to benefit most.</p><p class="lens zh">难以分辨真实内容与AI生成内容的普通社交媒体用户将从中受益最大。</p></div>
+</li>
+<li data-id="s0-3" data-en="AWS is making Anthropic Claude available on-premises for the first time. Anthropic bringing Claude on-premises via AWS marks a shift toward enterprise AI deployment inside customers&#x27; own data centers, addressing data privacy and compliance concerns that have slowed adoption. Regulated industries (finance, healthcare, government) that couldn&#x27;t previously use cloud-only AI due to compliance rules are the main beneficiaries." data-zh="AWS首次让Anthropic的Claude实现本地化部署。Anthropic通过AWS将Claude引入本地部署，标志着企业级AI部署向客户自有数据中心转移的趋势，解决了此前阻碍采用的数据隐私与合规顾虑。此前因合规规定无法使用纯云端AI的受监管行业（金融、医疗、政府）是主要受益者。">
+<div class="bi">
+<p class="title"><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">AWS is making Anthropic Claude available on-premises for the first time</a></p>
+<p class="title-zh">AWS首次让Anthropic的Claude实现本地化部署</p>
+</div>
+<p class="source">AI News &amp; Artificial Intelligence | TechCrunch</p>
+<div class="bi"><p class="why">Anthropic bringing Claude on-premises via AWS marks a shift toward enterprise AI deployment inside customers&#x27; own data centers, addressing data privacy and compliance concerns that have slowed adoption.</p><p class="why zh">Anthropic通过AWS将Claude引入本地部署，标志着企业级AI部署向客户自有数据中心转移的趋势，解决了此前阻碍采用的数据隐私与合规顾虑。</p></div>
+<div class="bi"><p class="lens">Regulated industries (finance, healthcare, government) that couldn&#x27;t previously use cloud-only AI due to compliance rules are the main beneficiaries.</p><p class="lens zh">此前因合规规定无法使用纯云端AI的受监管行业（金融、医疗、政府）是主要受益者。</p></div>
+</li>
+<li data-id="s0-4" data-en="Perplexity caught an autonomous AI hacker trying to steal tokens. An autonomous AI agent attempting to steal tokens from Perplexity illustrates an emerging security threat: AI systems being weaponized to attack other AI systems without human operators. Security teams and smaller companies without dedicated AI-safety resources may be most vulnerable to this new attack vector." data-zh="Perplexity发现一个自主AI黑客试图窃取代币。一个自主AI代理试图从Perplexity窃取代币，揭示了一种新兴的安全威胁：AI系统被武器化，在无人类操作者介入的情况下攻击其他AI系统。缺乏专门AI安全资源的安全团队和小公司可能最容易受到这种新型攻击方式的威胁。">
+<div class="bi">
+<p class="title"><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/">Perplexity caught an autonomous AI hacker trying to steal tokens</a></p>
+<p class="title-zh">Perplexity发现一个自主AI黑客试图窃取代币</p>
+</div>
+<p class="source">AI News &amp; Artificial Intelligence | TechCrunch</p>
+<div class="bi"><p class="why">An autonomous AI agent attempting to steal tokens from Perplexity illustrates an emerging security threat: AI systems being weaponized to attack other AI systems without human operators.</p><p class="why zh">一个自主AI代理试图从Perplexity窃取代币，揭示了一种新兴的安全威胁：AI系统被武器化，在无人类操作者介入的情况下攻击其他AI系统。</p></div>
+<div class="bi"><p class="lens">Security teams and smaller companies without dedicated AI-safety resources may be most vulnerable to this new attack vector.</p><p class="lens zh">缺乏专门AI安全资源的安全团队和小公司可能最容易受到这种新型攻击方式的威胁。</p></div>
+</li>
+</ol></section>
+<section style="--accent:#3A7D7C" aria-labelledby="h-tech" data-id="tech" data-en="Tech &amp; engineering. The big infrastructure story today is the accelerating push to post-quantum cryptography, with the NSA and open-source projects like WireGuard moving to shore up encryption before quantum computers can break it. Meanwhile, hardware and orbital infrastructure news highlights both the physical limits of chip design and the fragility of space-based networks amid geopolitical tension." data-zh="科技与工程。今日最大的基础设施新闻是后量子密码学推进步伐的加快，美国国家安全局（NSA）以及WireGuard等开源项目正在抢在量子计算机破解现有加密技术之前加固安全防线。与此同时，硬件与轨道基础设施方面的新闻，既凸显了芯片设计的物理极限，也暴露了地缘政治紧张局势下太空网络的脆弱性。">
+<h2 id="h-tech">Tech &amp; engineering <span class="zh-name">科技与工程</span></h2>
+<div class="bi"><p class="overview">The big infrastructure story today is the accelerating push to post-quantum cryptography, with the NSA and open-source projects like WireGuard moving to shore up encryption before quantum computers can break it. Meanwhile, hardware and orbital infrastructure news highlights both the physical limits of chip design and the fragility of space-based networks amid geopolitical tension.</p><p class="overview zh">今日最大的基础设施新闻是后量子密码学推进步伐的加快，美国国家安全局（NSA）以及WireGuard等开源项目正在抢在量子计算机破解现有加密技术之前加固安全防线。与此同时，硬件与轨道基础设施方面的新闻，既凸显了芯片设计的物理极限，也暴露了地缘政治紧张局势下太空网络的脆弱性。</p></div>
+<ol>
+<li data-id="s1-0" data-en="NSA advises immediate transition to post-quantum cryptography. A formal NSA advisory urging immediate adoption of post-quantum cryptography is a rare, concrete signal that government agencies see quantum-breakable encryption as a near-term, not theoretical, risk. Affects anyone relying on current encryption standards for long-term data security, from enterprises to ordinary users." data-zh="NSA建议立即转向后量子密码技术。NSA发布正式公告，敦促立即采用后量子密码技术，这是一个罕见而具体的信号，表明政府机构认为量子可破解加密是近在眼前、而非理论上的风险。从企业到普通用户，任何依赖当前加密标准来保障长期数据安全的人都会受到影响。">
+<div class="bi">
+<p class="title"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA advises immediate transition to post-quantum cryptography</a></p>
+<p class="title-zh">NSA建议立即转向后量子密码技术</p>
+</div>
+<p class="source">Hacker News: Front Page</p>
+<div class="bi"><p class="why">A formal NSA advisory urging immediate adoption of post-quantum cryptography is a rare, concrete signal that government agencies see quantum-breakable encryption as a near-term, not theoretical, risk.</p><p class="why zh">NSA发布正式公告，敦促立即采用后量子密码技术，这是一个罕见而具体的信号，表明政府机构认为量子可破解加密是近在眼前、而非理论上的风险。</p></div>
+<div class="bi"><p class="lens">Affects anyone relying on current encryption standards for long-term data security, from enterprises to ordinary users.</p><p class="lens zh">从企业到普通用户，任何依赖当前加密标准来保障长期数据安全的人都会受到影响。</p></div>
+</li>
+<li data-id="s1-1" data-en="Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth. WireGuard, widely used for secure VPNs, is adding post-quantum support—an important real-world step in hardening everyday internet infrastructure against future quantum attacks. Open-source maintainers and the broader security community who depend on WireGuard&#x27;s lightweight, trusted design." data-zh="后量子版WireGuard、WireGuard v2，以及持续不断的AI新发现等。被广泛用于安全VPN的WireGuard正在加入后量子支持——这是加固日常互联网基础设施、防范未来量子攻击的重要现实举措。依赖WireGuard轻量级、可信设计的开源维护者及更广泛的安全社区。">
+<div class="bi">
+<p class="title"><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></p>
+<p class="title-zh">后量子版WireGuard、WireGuard v2，以及持续不断的AI新发现等</p>
+</div>
+<p class="source">Hacker News: Front Page</p>
+<div class="bi"><p class="why">WireGuard, widely used for secure VPNs, is adding post-quantum support—an important real-world step in hardening everyday internet infrastructure against future quantum attacks.</p><p class="why zh">被广泛用于安全VPN的WireGuard正在加入后量子支持——这是加固日常互联网基础设施、防范未来量子攻击的重要现实举措。</p></div>
+<div class="bi"><p class="lens">Open-source maintainers and the broader security community who depend on WireGuard&#x27;s lightweight, trusted design.</p><p class="lens zh">依赖WireGuard轻量级、可信设计的开源维护者及更广泛的安全社区。</p></div>
+</li>
+<li data-id="s1-2" data-en="How new materials can beat copper for internal chip wiring. As copper wiring becomes a bottleneck for chip performance, new materials research could determine the next decade&#x27;s gains in computing speed and efficiency. Chip engineers and hardware manufacturers facing physical limits as Moore&#x27;s Law slows." data-zh="新材料如何在芯片内部布线上超越铜。随着铜布线成为芯片性能的瓶颈，新材料研究可能决定未来十年计算速度与效率的提升空间。在摩尔定律放缓之际面临物理极限的芯片工程师和硬件制造商。">
+<div class="bi">
+<p class="title"><a href="https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/">How new materials can beat copper for internal chip wiring</a></p>
+<p class="title-zh">新材料如何在芯片内部布线上超越铜</p>
+</div>
+<p class="source">Ars Technica</p>
+<div class="bi"><p class="why">As copper wiring becomes a bottleneck for chip performance, new materials research could determine the next decade&#x27;s gains in computing speed and efficiency.</p><p class="why zh">随着铜布线成为芯片性能的瓶颈，新材料研究可能决定未来十年计算速度与效率的提升空间。</p></div>
+<div class="bi"><p class="lens">Chip engineers and hardware manufacturers facing physical limits as Moore&#x27;s Law slows.</p><p class="lens zh">在摩尔定律放缓之际面临物理极限的芯片工程师和硬件制造商。</p></div>
+</li>
+<li data-id="s1-3" data-en="The myth of the shutdown-proof satellite network. This piece debunks the assumption that satellite internet (like Starlink) is immune to government shutdowns, revealing how operators and regulators can still restrict access during crises. People in conflict zones or under authoritarian rule who may wrongly believe satellite internet guarantees them a lifeline." data-zh="“抗关停卫星网络”的神话。这篇文章揭穿了一种假设——即卫星互联网（如星链）不受政府关停影响——揭示了运营商和监管机构在危机时期仍可限制访问的方式。身处冲突地区或威权统治下、可能误以为卫星互联网能保证其生命线的人们。">
+<div class="bi">
+<p class="title"><a href="https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds">The myth of the shutdown-proof satellite network</a></p>
+<p class="title-zh">“抗关停卫星网络”的神话</p>
+</div>
+<p class="source">Rest of World - Latest</p>
+<div class="bi"><p class="why">This piece debunks the assumption that satellite internet (like Starlink) is immune to government shutdowns, revealing how operators and regulators can still restrict access during crises.</p><p class="why zh">这篇文章揭穿了一种假设——即卫星互联网（如星链）不受政府关停影响——揭示了运营商和监管机构在危机时期仍可限制访问的方式。</p></div>
+<div class="bi"><p class="lens">People in conflict zones or under authoritarian rule who may wrongly believe satellite internet guarantees them a lifeline.</p><p class="lens zh">身处冲突地区或威权统治下、可能误以为卫星互联网能保证其生命线的人们。</p></div>
+</li>
+<li data-id="s1-4" data-en="Here&#x27;s what we know about China&#x27;s recent test of a space weapon. China&#x27;s recent space weapon test raises concerns about the militarization of orbital infrastructure, which underpins global communications, navigation, and surveillance systems. International security analysts and anyone dependent on satellite infrastructure that could become a target in future conflicts." data-zh="关于中国近期太空武器试验，我们已知道的信息。中国近期的太空武器试验引发了对轨道基础设施军事化的担忧，而这些基础设施正是全球通信、导航和监视系统的支柱。国际安全分析人士，以及任何依赖卫星基础设施、而这些设施可能在未来冲突中成为打击目标的人。">
+<div class="bi">
+<p class="title"><a href="https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/">Here&#x27;s what we know about China&#x27;s recent test of a space weapon</a></p>
+<p class="title-zh">关于中国近期太空武器试验，我们已知道的信息</p>
+</div>
+<p class="source">Ars Technica</p>
+<div class="bi"><p class="why">China&#x27;s recent space weapon test raises concerns about the militarization of orbital infrastructure, which underpins global communications, navigation, and surveillance systems.</p><p class="why zh">中国近期的太空武器试验引发了对轨道基础设施军事化的担忧，而这些基础设施正是全球通信、导航和监视系统的支柱。</p></div>
+<div class="bi"><p class="lens">International security analysts and anyone dependent on satellite infrastructure that could become a target in future conflicts.</p><p class="lens zh">国际安全分析人士，以及任何依赖卫星基础设施、而这些设施可能在未来冲突中成为打击目标的人。</p></div>
+</li>
+</ol></section>
+<section style="--accent:#8C3F5D" aria-labelledby="h-world" data-id="world" data-en="War, conflict &amp; humanity. " data-zh="">
+<h2 id="h-world">War, conflict &amp; humanity <span class="zh-name">战争、冲突与人道议题</span></h2>
+
+<ol>
+<li data-id="s2-0" data-en="Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv." data-zh="俄罗斯袭击购物中心，新一轮致命袭击致基辅陷入混乱。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss">Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv</a></p>
+<p class="title-zh">俄罗斯袭击购物中心，新一轮致命袭击致基辅陷入混乱</p>
+</div>
+<p class="source">BBC News</p>
+<p class="why">The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.</p>
+</li>
+<li data-id="s2-1" data-en="Botswana investigates deaths of over 40 elephants after water pump failure." data-zh="博茨瓦纳调查水泵故障后40余头大象死亡事件。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&amp;at_campaign=rss">Botswana investigates deaths of over 40 elephants after water pump failure</a></p>
+<p class="title-zh">博茨瓦纳调查水泵故障后40余头大象死亡事件</p>
+</div>
+<p class="source">BBC News</p>
+<p class="why">Botswana is home to the world&#x27;s largest elephant population, with more than 130,000 animals.</p>
+</li>
+<li data-id="s2-2" data-en="Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs." data-zh="苏丹欢迎阿联酋退出“四方机制”，呼吁停止“干涉”内政。">
+<div class="bi">
+<p class="title"><a href="https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss">Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs</a></p>
+<p class="title-zh">苏丹欢迎阿联酋退出“四方机制”，呼吁停止“干涉”内政</p>
+</div>
+<p class="source">Al Jazeera – Breaking News, World News and Video from Al…</p>
+<p class="why">Sudan says Abu Dhabi’s withdrawal would allow Khartoum to engage more positively with the group&#x27;s remaining members.</p>
+</li>
+<li data-id="s2-3" data-en="North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list." data-zh="朝鲜跆拳道被列入联合国教科文组织非物质文化遗产名录。">
+<div class="bi">
+<p class="title"><a href="https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss">North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list</a></p>
+<p class="title-zh">朝鲜跆拳道被列入联合国教科文组织非物质文化遗产名录</p>
+</div>
+<p class="source">Al Jazeera – Breaking News, World News and Video from Al…</p>
+<p class="why">The North Korean version of the martial art has emphasised its traditional martial arts roots.</p>
+</li>
+<li data-id="s2-4" data-en="Rethinking Humanitarianism | The human cost of internet shutdowns." data-zh="重新思考人道主义｜互联网关停的人道代价。">
+<div class="bi">
+<p class="title"><a href="https://www.thenewhumanitarian.org/podcasts/2026/12/03/rethinking-humanitarianism-human-cost-internet-shutdowns">Rethinking Humanitarianism | The human cost of internet shutdowns</a></p>
+<p class="title-zh">重新思考人道主义｜互联网关停的人道代价</p>
+</div>
+<p class="source">The New Humanitarian</p>
+<p class="why">Internet shutdowns have become a weapon of war. We examine their full human cost, how civilians adapt, and how humanitarians should respond.</p>
+</li>
+</ol></section>
+<section style="--accent:#5A7B3A" aria-labelledby="h-economy" data-id="economy" data-en="Economy. Energy politics and trade realignment dominate today&#x27;s economic news, from cracks in OPEC&#x27;s unity to Europe&#x27;s struggle to reduce China dependence. Meanwhile, UK consumers get a rare break at the pump, even as a major oil field decision stalls and employers signal what skills actually matter in an AI-disrupted job market." data-zh="经济。今日经济新闻聚焦能源政治与贸易格局的重塑，从欧佩克内部团结出现裂痕，到欧洲在摆脱对华依赖上举步维艰。与此同时，英国消费者在油价上迎来难得喘息，一项重大油田决策却陷入停滞，而雇主们也在释放信号，表明在AI冲击就业市场之际，哪些技能才真正重要。">
+<h2 id="h-economy">Economy <span class="zh-name">经济</span></h2>
+<div class="bi"><p class="overview">Energy politics and trade realignment dominate today&#x27;s economic news, from cracks in OPEC&#x27;s unity to Europe&#x27;s struggle to reduce China dependence. Meanwhile, UK consumers get a rare break at the pump, even as a major oil field decision stalls and employers signal what skills actually matter in an AI-disrupted job market.</p><p class="overview zh">今日经济新闻聚焦能源政治与贸易格局的重塑，从欧佩克内部团结出现裂痕，到欧洲在摆脱对华依赖上举步维艰。与此同时，英国消费者在油价上迎来难得喘息，一项重大油田决策却陷入停滞，而雇主们也在释放信号，表明在AI冲击就业市场之际，哪些技能才真正重要。</p></div>
+<ol>
+<li data-id="s3-0" data-en="Is OPEC about to implode?. Iraq questioning OPEC&#x27;s value after the UAE&#x27;s exit signals potential fragmentation of the cartel that has long influenced global oil prices and, by extension, costs for drivers and businesses worldwide. Oil-producing nations&#x27; internal politics ripple out to every household paying for fuel and heating." data-zh="欧佩克即将分崩离析？。在阿联酋退出后，伊拉克质疑欧佩克的存在价值，这预示着这个长期影响全球油价、进而影响全世界司机和企业成本的卡特尔组织可能出现分裂。产油国的内部政治将波及每一个为燃料和取暖买单的家庭。">
+<div class="bi">
+<p class="title"><a href="https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode">Is OPEC about to implode?</a></p>
+<p class="title-zh">欧佩克即将分崩离析？</p>
+</div>
+<p class="source">Finance &amp; economics</p>
+<div class="bi"><p class="why">Iraq questioning OPEC&#x27;s value after the UAE&#x27;s exit signals potential fragmentation of the cartel that has long influenced global oil prices and, by extension, costs for drivers and businesses worldwide.</p><p class="why zh">在阿联酋退出后，伊拉克质疑欧佩克的存在价值，这预示着这个长期影响全球油价、进而影响全世界司机和企业成本的卡特尔组织可能出现分裂。</p></div>
+<div class="bi"><p class="lens">Oil-producing nations&#x27; internal politics ripple out to every household paying for fuel and heating.</p><p class="lens zh">产油国的内部政治将波及每一个为燃料和取暖买单的家庭。</p></div>
+</li>
+<li data-id="s3-1" data-en="Diversifying supply chains is hard—just ask Europe. The EU&#x27;s difficulty diversifying away from Chinese supply chains shows how deeply embedded global trade dependencies are, with implications for prices and availability of goods across Europe. European manufacturers and consumers face higher costs or shortages if diversification efforts stall." data-zh="供应链多元化有多难？问问欧洲就知道了。欧盟在摆脱对中国供应链依赖方面遇到的困难，表明全球贸易依存关系根深蒂固，这将影响欧洲各地商品的价格与供应情况。如果多元化努力停滞不前，欧洲制造商和消费者将面临更高成本或商品短缺。">
+<div class="bi">
+<p class="title"><a href="https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe">Diversifying supply chains is hard—just ask Europe</a></p>
+<p class="title-zh">供应链多元化有多难？问问欧洲就知道了</p>
+</div>
+<p class="source">Finance &amp; economics</p>
+<div class="bi"><p class="why">The EU&#x27;s difficulty diversifying away from Chinese supply chains shows how deeply embedded global trade dependencies are, with implications for prices and availability of goods across Europe.</p><p class="why zh">欧盟在摆脱对中国供应链依赖方面遇到的困难，表明全球贸易依存关系根深蒂固，这将影响欧洲各地商品的价格与供应情况。</p></div>
+<div class="bi"><p class="lens">European manufacturers and consumers face higher costs or shortages if diversification efforts stall.</p><p class="lens zh">如果多元化努力停滞不前，欧洲制造商和消费者将面临更高成本或商品短缺。</p></div>
+</li>
+<li data-id="s3-2" data-en="Petrol prices fall 16p in November in biggest monthly drop on record. A record monthly drop in UK petrol prices offers tangible relief to households, though prices remain elevated from pre-conflict levels, showing how geopolitical events continue to shape everyday costs. Ordinary drivers and families budgeting for transport costs feel this directly, even if the relief is partial." data-zh="11月英国汽油价格下跌16便士，创下有记录以来最大单月跌幅。英国汽油价格创下单月最大跌幅，给家庭带来了切实的喘息空间，尽管价格仍高于冲突前水平，这表明地缘政治事件持续塑造着日常生活成本。普通司机和为交通费用精打细算的家庭将直接感受到这一变化，尽管这种缓解只是部分的。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&amp;at_campaign=rss">Petrol prices fall 16p in November in biggest monthly drop on record</a></p>
+<p class="title-zh">11月英国汽油价格下跌16便士，创下有记录以来最大单月跌幅</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">A record monthly drop in UK petrol prices offers tangible relief to households, though prices remain elevated from pre-conflict levels, showing how geopolitical events continue to shape everyday costs.</p><p class="why zh">英国汽油价格创下单月最大跌幅，给家庭带来了切实的喘息空间，尽管价格仍高于冲突前水平，这表明地缘政治事件持续塑造着日常生活成本。</p></div>
+<div class="bi"><p class="lens">Ordinary drivers and families budgeting for transport costs feel this directly, even if the relief is partial.</p><p class="lens zh">普通司机和为交通费用精打细算的家庭将直接感受到这一变化，尽管这种缓解只是部分的。</p></div>
+</li>
+<li data-id="s3-3" data-en="Decision on Rosebank oil field likely to be pushed into next year. The delayed decision on the Rosebank oil field reflects tension between energy security, job creation, and climate commitments—a debate with real economic and environmental stakes. Workers in the oil sector and communities near the North Sea await clarity on jobs, while climate advocates watch for emissions impact." data-zh="罗斯班克油田的决策可能推迟至明年。罗斯班克油田决策的推迟，反映出能源安全、就业创造与气候承诺之间的张力——这是一场关乎实际经济与环境利益的辩论。石油行业工人以及北海附近社区正等待明确答案以确定就业前景，而气候倡导者则在关注其对排放的影响。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&amp;at_campaign=rss">Decision on Rosebank oil field likely to be pushed into next year</a></p>
+<p class="title-zh">罗斯班克油田的决策可能推迟至明年</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">The delayed decision on the Rosebank oil field reflects tension between energy security, job creation, and climate commitments—a debate with real economic and environmental stakes.</p><p class="why zh">罗斯班克油田决策的推迟，反映出能源安全、就业创造与气候承诺之间的张力——这是一场关乎实际经济与环境利益的辩论。</p></div>
+<div class="bi"><p class="lens">Workers in the oil sector and communities near the North Sea await clarity on jobs, while climate advocates watch for emissions impact.</p><p class="lens zh">石油行业工人以及北海附近社区正等待明确答案以确定就业前景，而气候倡导者则在关注其对排放的影响。</p></div>
+</li>
+<li data-id="s3-4" data-en="Job hunting? Employers prefer critical-thinking skills to AI chops. Employers valuing critical thinking over AI skills suggests the job market isn&#x27;t shifting as fast as tech hype suggests, offering reassurance to workers worried about automation. Job seekers and students planning careers may find this a useful counter to AI-anxiety narratives." data-zh="求职中？雇主更看重批判性思维能力而非AI技能。雇主重视批判性思维胜过AI技能，这表明就业市场的变化速度并未如科技炒作所暗示的那般剧烈，这给担忧自动化冲击的劳动者带来了一丝安慰。正在规划职业道路的求职者和学生可能会发现，这为“AI焦虑”叙事提供了一种有益的反思视角。">
+<div class="bi">
+<p class="title"><a href="https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking">Job hunting? Employers prefer critical-thinking skills to AI chops</a></p>
+<p class="title-zh">求职中？雇主更看重批判性思维能力而非AI技能</p>
+</div>
+<p class="source">NPR Topics: Economy</p>
+<div class="bi"><p class="why">Employers valuing critical thinking over AI skills suggests the job market isn&#x27;t shifting as fast as tech hype suggests, offering reassurance to workers worried about automation.</p><p class="why zh">雇主重视批判性思维胜过AI技能，这表明就业市场的变化速度并未如科技炒作所暗示的那般剧烈，这给担忧自动化冲击的劳动者带来了一丝安慰。</p></div>
+<div class="bi"><p class="lens">Job seekers and students planning careers may find this a useful counter to AI-anxiety narratives.</p><p class="lens zh">正在规划职业道路的求职者和学生可能会发现，这为“AI焦虑”叙事提供了一种有益的反思视角。</p></div>
+</li>
+</ol></section>
+<section style="--accent:#A86B12" aria-labelledby="h-perspective" data-id="perspective" data-en="Perspective. Today&#x27;s perspective stories range from the unfinished justice for Bosnian war survivors and the staggering scale of modern slavery, to quieter signs of hope like seahorses returning to Naples&#x27; waters. Together they ask us to look closely at lives shaped by violence, exploitation, and resilience that rarely make headlines." data-zh="视角。今日的深度报道涵盖多个主题：波斯尼亚战争幸存者尚未得到的正义、现代奴隶制令人震惊的规模，也有一些更为静谧的希望迹象，比如海马重返那不勒斯海域。这些故事共同促使我们去关注那些被暴力、剥削与坚韧所塑造、却鲜少登上头条的生命。">
+<h2 id="h-perspective">Perspective <span class="zh-name">视角</span></h2>
+<div class="bi"><p class="overview">Today&#x27;s perspective stories range from the unfinished justice for Bosnian war survivors and the staggering scale of modern slavery, to quieter signs of hope like seahorses returning to Naples&#x27; waters. Together they ask us to look closely at lives shaped by violence, exploitation, and resilience that rarely make headlines.</p><p class="overview zh">今日的深度报道涵盖多个主题：波斯尼亚战争幸存者尚未得到的正义、现代奴隶制令人震惊的规模，也有一些更为静谧的希望迹象，比如海马重返那不勒斯海域。这些故事共同促使我们去关注那些被暴力、剥削与坚韧所塑造、却鲜少登上头条的生命。</p></div>
+<ol>
+<li data-id="s4-0" data-en="They endured Bosnia’s worst atrocities. Three decades on, justice has yet to come. Three decades after Bosnia&#x27;s war, survivors of rape and torture still wait for justice while perpetrators live freely—a stark reminder that peace agreements don&#x27;t always mean accountability. Survivors of wartime sexual violence whose suffering continues long after the conflict officially ended." data-zh="他们曾经历波斯尼亚最惨烈的暴行。三十年过去，正义仍未到来。波斯尼亚战争结束三十年后，强奸和酷刑的幸存者仍在等待正义，而施暴者却逍遥法外——这清楚地提醒人们，和平协议并不总是意味着问责的到来。战时性暴力的幸存者，他们的苦难在冲突正式结束后仍长久持续。">
+<div class="bi">
+<p class="title"><a href="https://www.theguardian.com/global-development/2026/dec/03/bosnia-survivors-war-crimes-justice">They endured Bosnia’s worst atrocities. Three decades on, justice has yet to come</a></p>
+<p class="title-zh">他们曾经历波斯尼亚最惨烈的暴行。三十年过去，正义仍未到来</p>
+</div>
+<p class="source">Global development | The Guardian</p>
+<div class="bi"><p class="why">Three decades after Bosnia&#x27;s war, survivors of rape and torture still wait for justice while perpetrators live freely—a stark reminder that peace agreements don&#x27;t always mean accountability.</p><p class="why zh">波斯尼亚战争结束三十年后，强奸和酷刑的幸存者仍在等待正义，而施暴者却逍遥法外——这清楚地提醒人们，和平协议并不总是意味着问责的到来。</p></div>
+<div class="bi"><p class="lens">Survivors of wartime sexual violence whose suffering continues long after the conflict officially ended.</p><p class="lens zh">战时性暴力的幸存者，他们的苦难在冲突正式结束后仍长久持续。</p></div>
+</li>
+<li data-id="s4-1" data-en="Trapped, duped, coerced: the 50m people living in modern slavery. One in 160 people globally live in modern slavery today, a sobering figure a century after nations pledged to abolish the practice entirely. The 50 million people trapped in forced labor, debt bondage, or forced marriage—often invisible to those who benefit from their labor." data-zh="被困、被骗、被胁迫：5000万生活在现代奴役中的人们。在各国承诺彻底废除奴隶制一个世纪之后，如今全球每160人中就有1人仍生活在现代奴役之中，这一数字令人深思。那5000万被困于强迫劳动、债务奴役或强迫婚姻之中的人，他们的处境往往对受益于其劳动的人而言是隐形的。">
+<div class="bi">
+<p class="title"><a href="https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years">Trapped, duped, coerced: the 50m people living in modern slavery</a></p>
+<p class="title-zh">被困、被骗、被胁迫：5000万生活在现代奴役中的人们</p>
+</div>
+<p class="source">Global development | The Guardian</p>
+<div class="bi"><p class="why">One in 160 people globally live in modern slavery today, a sobering figure a century after nations pledged to abolish the practice entirely.</p><p class="why zh">在各国承诺彻底废除奴隶制一个世纪之后，如今全球每160人中就有1人仍生活在现代奴役之中，这一数字令人深思。</p></div>
+<div class="bi"><p class="lens">The 50 million people trapped in forced labor, debt bondage, or forced marriage—often invisible to those who benefit from their labor.</p><p class="lens zh">那5000万被困于强迫劳动、债务奴役或强迫婚姻之中的人，他们的处境往往对受益于其劳动的人而言是隐形的。</p></div>
+</li>
+<li data-id="s4-2" data-en="How Seahorses Came Home to the Gulf of Naples. A small, hopeful discovery of seahorses returning to a protected marine park shows how conservation efforts can yield quiet wins worth celebrating. Marine researchers and the ecosystem itself, offering a rare good-news story amid typical environmental doom." data-zh="海马如何重返那不勒斯湾。海马重返一处受保护海洋公园的小小而充满希望的发现，展现了保护工作能够带来值得庆祝的安静胜利。海洋研究人员以及生态系统本身，为充斥着环境悲观论调的新闻注入了一则难得的好消息。">
+<div class="bi">
+<p class="title"><a href="https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/">How Seahorses Came Home to the Gulf of Naples</a></p>
+<p class="title-zh">海马如何重返那不勒斯湾</p>
+</div>
+<p class="source">Reasons to be Cheerful</p>
+<div class="bi"><p class="why">A small, hopeful discovery of seahorses returning to a protected marine park shows how conservation efforts can yield quiet wins worth celebrating.</p><p class="why zh">海马重返一处受保护海洋公园的小小而充满希望的发现，展现了保护工作能够带来值得庆祝的安静胜利。</p></div>
+<div class="bi"><p class="lens">Marine researchers and the ecosystem itself, offering a rare good-news story amid typical environmental doom.</p><p class="lens zh">海洋研究人员以及生态系统本身，为充斥着环境悲观论调的新闻注入了一则难得的好消息。</p></div>
+</li>
+<li data-id="s4-3" data-en="Should women be kings?. This essay challenges assumptions about power and leadership, asking whether traditionally male models of rule by force are what current crises actually need. Women leaders throughout history whose different approaches to power are often overlooked in favor of force-based narratives." data-zh="女性应该称王吗？。这篇文章挑战了人们对权力与领导力的固有假设，追问当下的种种危机真正需要的，是否正是那种传统上以男性武力统治为模式的权力。历史上的女性领导者，她们在权力运用上不同于以武力为核心的叙事方式，却往往被人忽视。">
+<div class="bi">
+<p class="title"><a href="https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well">Should women be kings?</a></p>
+<p class="title-zh">女性应该称王吗？</p>
+</div>
+<p class="source">Aeon | a world of ideas</p>
+<div class="bi"><p class="why">This essay challenges assumptions about power and leadership, asking whether traditionally male models of rule by force are what current crises actually need.</p><p class="why zh">这篇文章挑战了人们对权力与领导力的固有假设，追问当下的种种危机真正需要的，是否正是那种传统上以男性武力统治为模式的权力。</p></div>
+<div class="bi"><p class="lens">Women leaders throughout history whose different approaches to power are often overlooked in favor of force-based narratives.</p><p class="lens zh">历史上的女性领导者，她们在权力运用上不同于以武力为核心的叙事方式，却往往被人忽视。</p></div>
+</li>
+<li data-id="s4-4" data-en="A people’s history of cement. A small town&#x27;s cement boom history reveals how industry, legend, and local identity intertwine in places rarely covered by national media. Residents of Davenport, CA, whose working-class industrial history is rarely documented on a national stage." data-zh="一部水泥的民间史。一个小镇水泥产业兴衰的历史，揭示了产业、传说与地方身份认同如何在那些鲜少被全国媒体报道的地方相互交织。加州达文波特的居民，他们那段以工人阶级为主的工业历史，在全国性舞台上鲜有记录。">
+<div class="bi">
+<p class="title"><a href="https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown">A people’s history of cement</a></p>
+<p class="title-zh">一部水泥的民间史</p>
+</div>
+<p class="source">Aeon | a world of ideas</p>
+<div class="bi"><p class="why">A small town&#x27;s cement boom history reveals how industry, legend, and local identity intertwine in places rarely covered by national media.</p><p class="why zh">一个小镇水泥产业兴衰的历史，揭示了产业、传说与地方身份认同如何在那些鲜少被全国媒体报道的地方相互交织。</p></div>
+<div class="bi"><p class="lens">Residents of Davenport, CA, whose working-class industrial history is rarely documented on a national stage.</p><p class="lens zh">加州达文波特的居民，他们那段以工人阶级为主的工业历史，在全国性舞台上鲜有记录。</p></div>
+</li>
+</ol></section>
+<footer>
+<h2>Other days</h2>
+<ul class="archive"><li><a href="2026-12-01.html">Tue, Dec 1</a></li><li><a href="2026-11-30.html">Mon, Nov 30</a></li><li><a href="2026-11-29.html">Sun, Nov 29</a></li><li><a href="2026-11-28.html">Sat, Nov 28</a></li><li><a href="2026-11-27.html">Fri, Nov 27</a></li><li><a href="2026-11-26.html">Thu, Nov 26</a></li><li><a href="2026-11-25.html">Wed, Nov 25</a></li><li><a href="2026-11-24.html">Tue, Nov 24</a></li><li><a href="2026-11-23.html">Mon, Nov 23</a></li><li><a href="2026-11-22.html">Sun, Nov 22</a></li><li><a href="2026-11-21.html">Sat, Nov 21</a></li><li><a href="2026-11-20.html">Fri, Nov 20</a></li><li><a href="2026-11-19.html">Thu, Nov 19</a></li><li><a href="2026-11-18.html">Wed, Nov 18</a></li><li><a href="2026-11-17.html">Tue, Nov 17</a></li><li><a href="2026-11-16.html">Mon, Nov 16</a></li><li><a href="2026-11-15.html">Sun, Nov 15</a></li><li><a href="2026-11-14.html">Sat, Nov 14</a></li><li><a href="2026-11-13.html">Fri, Nov 13</a></li><li><a href="2026-11-12.html">Thu, Nov 12</a></li><li><a href="2026-11-11.html">Wed, Nov 11</a></li><li><a href="2026-11-10.html">Tue, Nov 10</a></li><li><a href="2026-11-09.html">Mon, Nov 9</a></li><li><a href="2026-11-08.html">Sun, Nov 8</a></li><li><a href="2026-11-07.html">Sat, Nov 7</a></li><li><a href="2026-11-06.html">Fri, Nov 6</a></li><li><a href="2026-11-05.html">Thu, Nov 5</a></li><li><a href="2026-11-04.html">Wed, Nov 4</a></li><li><a href="2026-11-03.html">Tue, Nov 3</a></li><li><a href="2026-11-02.html">Mon, Nov 2</a></li><li><a href="2026-11-01.html">Sun, Nov 1</a></li><li><a href="2026-10-31.html">Sat, Oct 31</a></li><li><a href="2026-10-30.html">Fri, Oct 30</a></li><li><a href="2026-10-29.html">Thu, Oct 29</a></li><li><a href="2026-10-28.html">Wed, Oct 28</a></li><li><a href="2026-10-27.html">Tue, Oct 27</a></li><li><a href="2026-10-26.html">Mon, Oct 26</a></li><li><a href="2026-10-25.html">Sun, Oct 25</a></li><li><a href="2026-10-24.html">Sat, Oct 24</a></li><li><a href="2026-10-23.html">Fri, Oct 23</a></li><li><a href="2026-10-22.html">Thu, Oct 22</a></li><li><a href="2026-10-21.html">Wed, Oct 21</a></li><li><a href="2026-10-20.html">Tue, Oct 20</a></li><li><a href="2026-10-19.html">Mon, Oct 19</a></li><li><a href="2026-10-18.html">Sun, Oct 18</a></li><li><a href="2026-10-17.html">Sat, Oct 17</a></li><li><a href="2026-10-16.html">Fri, Oct 16</a></li><li><a href="2026-10-15.html">Thu, Oct 15</a></li><li><a href="2026-10-14.html">Wed, Oct 14</a></li><li><a href="2026-10-13.html">Tue, Oct 13</a></li><li><a href="2026-10-12.html">Mon, Oct 12</a></li><li><a href="2026-10-11.html">Sun, Oct 11</a></li><li><a href="2026-10-10.html">Sat, Oct 10</a></li><li><a href="2026-10-09.html">Fri, Oct 9</a></li><li><a href="2026-10-08.html">Thu, Oct 8</a></li><li><a href="2026-10-07.html">Wed, Oct 7</a></li><li><a href="2026-10-06.html">Tue, Oct 6</a></li><li><a href="2026-10-05.html">Mon, Oct 5</a></li><li><a href="2026-10-04.html">Sun, Oct 4</a></li><li><a href="2026-10-03.html">Sat, Oct 3</a></li></ul>
+<p>Subscribe in any reader with <a href="feed.xml">feed.xml</a>.</p>
+</footer>
+</main>
+<script>
+(() => {
+  const main = document.querySelector("main");
+  const controls = document.querySelector(".controls");
+  if (!main || !controls || !window.fetch) return;
+
+  // ---------- settings (prepared once, remembered on this device) ----------
+  const SETTINGS = "dp-settings-v1", POS = "dp-position-v1";
+  const read = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || "{}") }; } catch (e) { return d; } };
+  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const SPEEDS = [1, 1.15, 1.25, 1.5];
+  let cfg = read(SETTINGS, { lang: "en", speed: 1, from: "resume", day: "", skip: [] });
+  try { const old = localStorage.getItem("say-lang"); if (old && !localStorage.getItem(SETTINGS)) cfg.lang = old; } catch (e) {}
+  // A setup link (?lang=zh&speed=1.25&skip=economy&from=latest) configures this device.
+  const startKey = c => (c.from === "day" ? "day:" + c.day : c.from);
+  const startBefore = startKey(cfg);
+  const q = new URLSearchParams(location.search);
+  if (q.has("lang")) cfg.lang = q.get("lang") === "zh" ? "zh" : "en";
+  if (q.has("speed") && SPEEDS.includes(+q.get("speed"))) cfg.speed = +q.get("speed");
+  if (q.has("skip")) cfg.skip = q.get("skip").split(",").filter(Boolean);
+  if (q.has("from")) {
+    const f = q.get("from");
+    if (/^\d{4}-\d{2}-\d{2}$/.test(f)) { cfg.from = "day"; cfg.day = f; } else if (f === "latest" || f === "resume") cfg.from = f;
+  }
+  write(SETTINGS, cfg);
+  if (cfg.from === "day" && startKey(cfg) !== startBefore) write(POS, { d: cfg.day, t: 0, done: false });
+  // One-time fix for devices that chose a start day before it reset the listening spot.
+  try {
+    if (!localStorage.getItem("dp-fix-start-v1")) {
+      if (cfg.from === "day" && cfg.day && read(POS, { d: "" }).d > cfg.day) write(POS, { d: cfg.day, t: 0, done: false });
+      localStorage.setItem("dp-fix-start-v1", "1");
+    }
+  } catch (e) {}
+
+  const DAY_LINK = /(?:^|\/)(\d{4}-\d{2}-\d{2})\.html$/;
+  const fromPath = location.pathname.match(DAY_LINK);
+  let pageDay = main.dataset.day || (fromPath && fromPath[1]) || "";
+
+  // ---------- markup ----------
+  const I = {
+    play: '<path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/>',
+    pause: '<rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/>',
+    back: '<path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="12" y="16.5" font-size="7" font-weight="700" text-anchor="middle" font-family="system-ui,sans-serif">15</text>',
+    next: '<path d="M5 6.2v11.6a.8.8 0 0 0 1.2.7L15 13v4.5a1 1 0 0 0 2 0v-11a1 1 0 0 0-2 0V11L6.2 5.5a.8.8 0 0 0-1.2.7z"/>',
+    tune: '<path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/>',
+  };
+  const svg = (k, s = 24) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="currentColor" aria-hidden="true">${I[k]}</svg>`;
+
+  const style = document.createElement("style");
+  style.textContent = `
+.controls{display:block!important;margin:0!important;gap:0!important}
+.controls>:not(.dp){display:none!important}
+.say,#briefing,#say-all,#say-lang{display:none!important}
+.dp{width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow:hidden;overflow-wrap:anywhere;--dp-bg:color-mix(in srgb,var(--ink) 6%,var(--paper));font-family:var(--sans);color:var(--ink);margin:-1.5rem 0 2rem;
+  background:var(--dp-bg);border-radius:22px;padding:1.1rem 1.1rem 1rem}
+.dp[hidden]{display:none}
+.dp-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:2.75rem}
+.dp-kicker,.dp-sub{min-width:0}
+.dp-kicker{font:600 .78rem/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.dp-icon{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:0;border-radius:999px;background:transparent;color:var(--muted);cursor:pointer;padding:0}
+.dp-icon:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.dp-title{font:600 clamp(1.3rem,5.2vw,1.65rem)/1.25 var(--sans);margin:.15rem 0 .35rem;
+  display:block;max-height:3.75em;overflow:hidden;overflow-wrap:anywhere}
+.dp-title.zh{font-family:var(--zh)}
+.dp-sub{font:400 .95rem/1.45 var(--sans);color:var(--muted);margin:0}
+.dp-bar{height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 12%,transparent);margin:1rem 0 .35rem;overflow:hidden}
+.dp-bar i{display:block;height:100%;width:0;background:var(--ink);border-radius:2px;transition:width .4s linear}
+.dp-times{display:flex;justify-content:space-between;font:500 .8rem/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.dp-row{display:flex;align-items:center;justify-content:center;gap:clamp(1.25rem,8vw,2.75rem);margin:.9rem 0 .2rem}
+.dp-btn{display:grid;place-items:center;border:0;cursor:pointer;color:var(--ink);background:transparent;border-radius:999px;padding:0;
+  width:3.75rem;height:3.75rem;-webkit-tap-highlight-color:transparent}
+.dp-btn:active{transform:scale(.94)}
+.dp-btn.dp-main{width:5.25rem;height:5.25rem;background:var(--ink);color:var(--paper);box-shadow:0 6px 18px color-mix(in srgb,var(--ink) 22%,transparent)}
+.dp-btn:disabled{opacity:.35;cursor:default}
+.dp button:focus-visible,.dp-mini button:focus-visible,.dp-sheet :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dp-mini{position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:calc(.75rem + env(safe-area-inset-bottom,0px));
+  width:min(46rem,calc(100% - 1.5rem));display:flex;align-items:center;gap:.5rem;padding:.45rem .45rem .45rem 1.1rem;
+  background:var(--ink);color:var(--paper);border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-family:var(--sans)}
+.dp-mini[hidden]{display:none}
+.dp-mini p{flex:1;min-width:0;margin:0;font:600 .95rem/1.3 var(--sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp-mini .dp-btn{color:var(--paper);width:3.25rem;height:3.25rem}
+body.dp-docked main{padding-bottom:7rem}
+li.dp-now{position:relative}
+li.dp-now::before{content:"";position:absolute;left:-1.6rem;top:.55rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent,var(--ink))}
+.dp-story{display:inline-flex;align-items:center;gap:.35rem;margin-top:.5rem;border:1px solid var(--rule);border-radius:999px;
+  padding:.3rem .8rem .3rem .6rem;background:transparent;color:var(--muted);font:500 .8rem/1.2 var(--sans);cursor:pointer}
+.dp-story:hover{color:var(--ink);border-color:var(--muted)}
+nav.days{display:flex;justify-content:space-between;gap:1rem;margin:.25rem 0 1rem;font:500 .9rem/1.4 var(--sans)}
+nav.days a{color:var(--muted)}
+main.swapping{opacity:.5;transition:opacity .15s}
+.dp-sheet{border:0;padding:0;width:min(30rem,100%);max-height:92vh;margin:auto auto 0;border-radius:22px 22px 0 0;
+  background:var(--paper);color:var(--ink);font-family:var(--sans)}
+@media (min-width:700px){.dp-sheet{margin:auto;border-radius:22px}}
+.dp-sheet::backdrop{background:rgba(0,0,0,.45)}
+.dp-sheet form{padding:1.25rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom,0px))}
+.dp-sheet h3{font:600 1.2rem/1.3 var(--sans);margin:0 0 1rem}
+.dp-sheet fieldset{border:0;margin:0 0 1.25rem;padding:0}
+.dp-sheet legend{font:600 .78rem/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem;padding:0}
+.dp-seg{display:flex;gap:.4rem;flex-wrap:wrap}
+.dp-seg label,.dp-opt{position:relative;cursor:pointer}
+.dp-seg input,.dp-opt input{position:absolute;opacity:0;pointer-events:none}
+.dp-seg span{display:block;min-width:3.25rem;text-align:center;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--rule);font:500 .95rem/1.2 var(--sans)}
+.dp-seg input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dp-seg input:focus-visible+span,.dp-opt input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.dp-opt{display:block;margin:0 0 .4rem}
+.dp-opt span{display:block;padding:.7rem .9rem;border-radius:14px;border:1px solid var(--rule);font:500 .95rem/1.3 var(--sans)}
+.dp-opt small{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:.1rem}
+.dp-opt input:checked+span{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.dp-sheet select{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:.5rem .6rem;margin:.4rem 0 0 .2rem}
+.dp-skip span{text-decoration:none}
+.dp-skip input:not(:checked)+span{color:var(--muted);text-decoration:line-through}
+.dp-link{display:flex;gap:.5rem;align-items:center}
+.dp-link{flex-wrap:wrap}
+.dp-pod{font:600 .95rem/1 var(--sans);border-radius:999px;padding:.75rem 1.1rem;background:var(--ink);color:var(--paper);text-decoration:none}
+.dp-link button,.dp-done{font:600 .95rem/1 var(--sans);border-radius:999px;padding:.75rem 1.1rem;cursor:pointer;border:1px solid var(--rule);background:transparent;color:var(--ink)}
+.dp-done{display:block;width:100%;margin-top:.5rem;background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dp-note{font-size:.82rem;color:var(--muted);margin:.4rem 0 0}`;
+  document.head.append(style);
+
+  const card = document.createElement("div");
+  card.className = "dp";
+  card.hidden = true;
+  card.innerHTML = `
+<div class="dp-top"><p class="dp-kicker"></p>
+<button class="dp-icon dp-open" type="button" aria-label="Listening settings">${svg("tune")}</button></div>
+<p class="dp-title"></p>
+<p class="dp-sub"></p>
+<div class="dp-bar" aria-hidden="true"><i></i></div>
+<div class="dp-times"><span class="dp-at"></span><span class="dp-left"></span></div>
+<div class="dp-row">
+<button class="dp-btn dp-back" type="button" aria-label="Back 15 seconds">${svg("back", 30)}</button>
+<button class="dp-btn dp-main dp-toggle" type="button" aria-label="Play">${svg("play", 38)}</button>
+<button class="dp-btn dp-next" type="button" aria-label="Next story">${svg("next", 30)}</button>
+</div>`;
+  controls.replaceChildren(card);
+  controls.hidden = false;
+  const headerEl = main.querySelector("header");
+  if (headerEl) headerEl.prepend(controls);   // Play is the first thing on every page
+
+  const mini = document.createElement("div");
+  mini.className = "dp-mini";
+  mini.hidden = true;
+  mini.innerHTML = `<p></p>
+<button class="dp-btn dp-toggle" type="button" aria-label="Play">${svg("play", 28)}</button>
+<button class="dp-btn dp-next" type="button" aria-label="Next story">${svg("next", 26)}</button>`;
+  document.body.append(mini);
+
+  const $ = s => card.querySelector(s);
+  const audio = new Audio();
+  audio.preload = "none";
+  audio.setAttribute("playsinline", "");
+  audio.hidden = true;
+  document.body.append(audio);   // iOS handles lock-screen audio more reliably for attached elements
+
+  // ---------- data ----------
+  let days = [];           // manifest, oldest first
+  let qi = -1;             // index of the day loaded in `audio`
+  let segs = [];           // [{t, id, sec}] for the loaded track, in order
+  let curSeg = null;
+  let caughtUp = false;
+  let pendingSeek = null;
+  const fmtDay = d => new Date(d + "T12:00:00").toLocaleDateString(cfg.lang === "zh" ? "zh-CN" : undefined, { weekday: "short", month: "short", day: "numeric" });
+  const mmss = s => { s = Math.max(0, Math.round(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+  const lang = () => cfg.lang;
+  const trackLang = day => (day[lang()] ? lang() : "en");
+  const position = () => read(POS, { d: "", t: 0, done: false });
+
+  function segsOf(day) {
+    const L = trackLang(day), at = (day.at || {})[L] || {};
+    const secs = (day.s || []).map(x => x[0]);
+    return Object.entries(at).map(([id, t]) => {
+      const m = id.match(/^s(\d+)-\d+$/);
+      return { t, id, sec: id === "top" ? null : m ? secs[+m[1]] : id };
+    }).sort((a, b) => a.t - b.t);
+  }
+  const included = s => !s || s.sec == null || !cfg.skip.includes(s.sec);
+  const segAt = t => { let c = segs[0] || null; for (const s of segs) { if (s.t <= t + 0.05) c = s; else break; } return c; };
+  function label(day, seg) {
+    if (!day) return "";
+    if (!seg || seg.id === "top") return lang() === "zh" ? "今日反思" : "Today's reflection";
+    const t = (day.t || {})[seg.id];
+    if (t) return (lang() === "zh" && t[1]) || t[0];
+    const s = (day.s || []).find(x => x[0] === seg.id);
+    return s ? ((lang() === "zh" && s[2]) || s[1]) : "";
+  }
+  const sectionName = (day, seg) => {
+    const s = seg && (day.s || []).find(x => x[0] === seg.sec);
+    return s ? ((lang() === "zh" && s[2]) || s[1]) : "";
+  };
+
+  // Where one tap of Play should start.
+  function plan() {
+    if (!days.length) return null;
+    const last = days.length - 1;
+    const floor = cfg.from === "latest" ? last
+      : cfg.from === "day" ? Math.max(0, days.findIndex(x => x.d >= cfg.day) < 0 ? last : days.findIndex(x => x.d >= cfg.day))
+      : 0;
+    const p = position();
+    const pi = days.findIndex(x => x.d === p.d);
+    if (pi >= floor && pi >= 0) {
+      if (!p.done) return { i: pi, t: p.t };
+      if (pi < last) return { i: pi + 1, t: 0 };
+      return { i: last, t: 0, caughtUp: true };
+    }
+    if (cfg.from === "resume" && pi < 0) return { i: last, t: 0 };
+    return { i: floor, t: 0 };
+  }
+  function minutesFrom(i, t) {
+    let s = 0;
+    for (let k = i; k < days.length; k++) s += ((days[k].dur || {})[trackLang(days[k])] || 0) - (k === i ? t : 0);
+    return Math.max(1, Math.round(s / 60));
+  }
+
+  // ---------- rendering ----------
+  const playing = () => !audio.paused && !audio.ended;
+  function paint() {
+    const p = qi >= 0 ? { i: qi, t: audio.currentTime } : plan();
+    if (!p) { card.hidden = true; return; }
+    card.hidden = false;
+    const day = days[p.i];
+    const active = qi >= 0;
+    const title = $(".dp-title");
+    title.classList.toggle("zh", lang() === "zh");
+    const left = days.length - 1 - p.i;
+    const more = left ? (lang() === "zh" ? `之后还有 ${left} 天` : `then ${left} more day${left > 1 ? "s" : ""}`) : "";
+    if (active && curSeg) {
+      $(".dp-kicker").textContent = [fmtDay(day.d), sectionName(day, curSeg)].filter(Boolean).join(" · ");
+      title.textContent = label(day, curSeg);
+      $(".dp-sub").textContent = more ? (lang() === "zh" ? `${more}，直到最新` : `${more[0].toUpperCase() + more.slice(1)} to the latest`) : (lang() === "zh" ? "最新一期" : "Latest briefing");
+    } else {
+      caughtUp = !!(p && p.caughtUp);
+      const n = days.length - p.i;
+      $(".dp-kicker").textContent = caughtUp ? (lang() === "zh" ? "已全部收听" : "All caught up")
+        : p.t > 5 ? (lang() === "zh" ? "继续收听" : "Pick up where you left off") : (lang() === "zh" ? "接下来" : "Up next");
+      title.textContent = caughtUp ? (lang() === "zh" ? "再听一遍最新简报" : "Replay the latest briefing")
+        : n > 1 ? (lang() === "zh" ? `${n} 期简报待听` : `${n} briefings to catch up on`) : fmtDay(day.d);
+      const range = n > 1 ? `${fmtDay(day.d)} → ${fmtDay(days[days.length - 1].d)}` : (lang() === "zh" ? "最新一期" : "Latest briefing");
+      const bits = [range, `${lang() === "zh" ? "约" : "about"} ${minutesFrom(p.i, p.t)} min`,
+                    lang() === "zh" ? "中文" : "English", `${cfg.speed}×`];
+      if (cfg.skip.length) bits.push(lang() === "zh" ? `跳过 ${cfg.skip.length} 个栏目` : `skipping ${cfg.skip.length} section${cfg.skip.length > 1 ? "s" : ""}`);
+      $(".dp-sub").textContent = bits.join(" · ");
+    }
+    const dur = audio.duration || (day.dur || {})[trackLang(day)] || 0;
+    const t = active ? audio.currentTime : p.t;
+    $(".dp-bar i").style.width = dur ? `${Math.min(100, 100 * t / dur)}%` : "0";
+    $(".dp-at").textContent = active || t ? mmss(t) : "";
+    $(".dp-left").textContent = dur && (active || t) ? `-${mmss(dur - t)}` : "";
+    const isPlaying = playing();
+    document.querySelectorAll(".dp-toggle").forEach(b => {
+      b.innerHTML = svg(isPlaying ? "pause" : "play", b.classList.contains("dp-main") ? 38 : 28);
+      b.setAttribute("aria-label", isPlaying ? "Pause" : "Play");
+    });
+    document.querySelectorAll(".dp-next").forEach(b => { b.disabled = !active; });
+    $(".dp-back").disabled = !active;
+    mini.querySelector("p").textContent = active && curSeg ? label(day, curSeg) : "";
+    highlight();
+  }
+  function highlight() {
+    document.querySelectorAll("li.dp-now").forEach(li => li.classList.remove("dp-now"));
+    if (qi >= 0 && curSeg && days[qi].d === pageDay) {
+      const li = document.querySelector(`li[data-id="${curSeg.id}"]`);
+      if (li) li.classList.add("dp-now");
+    }
+  }
+  // Mini player whenever the big card is scrolled away during playback.
+  let cardVisible = true;
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => { cardVisible = es[0].isIntersecting; dock(); }).observe(card);
+  }
+  function dock() {
+    const show = qi >= 0 && !cardVisible && !audio.ended;
+    mini.hidden = !show;
+    document.body.classList.toggle("dp-docked", show);
+  }
+
+  // ---------- playback ----------
+  function load(i, t, autoplay) {
+    const day = days[i], src = day[trackLang(day)];
+    const followPage = qi < 0 || days[qi].d === pageDay;   // the page shows the day being played
+    qi = i;
+    segs = segsOf(day);
+    pendingSeek = t;
+    if ((audio.getAttribute("src") || "").split("#")[0] !== src) { audio.src = src; audio.load(); }
+    else if (audio.readyState >= 1) applySeek();
+    audio.playbackRate = audio.defaultPlaybackRate = cfg.speed;
+    curSeg = segAt(t || 0);
+    if (autoplay) audio.play().catch(() => {});
+    meta();
+    if (followPage && day.d !== pageDay) go(day.d, true);
+    paint();
+  }
+  function applySeek() {
+    if (pendingSeek == null) return;
+    let t = pendingSeek;
+    pendingSeek = null;
+    const s = segAt(t);
+    if (!included(s)) { const n = segs.find(x => x.t > t && included(x)); if (n) t = n.t; }
+    try { audio.currentTime = t; } catch (e) {}
+  }
+  audio.addEventListener("loadedmetadata", () => { audio.playbackRate = cfg.speed; applySeek(); paint(); });
+
+  function start() {
+    const p = plan();
+    if (!p) return;
+    if (p.caughtUp) write(POS, { d: days[p.i].d, t: 0, done: false });
+    load(p.i, p.t, true);
+  }
+  // iOS can drop the audio output while paused from the lock screen, so "play"
+  // resumes silently. After any real pause, rebuild the stream at the same second.
+  let pausedAt = 0;
+  function resume() {
+    if (qi < 0) return start();
+    if (pausedAt && Date.now() - pausedAt > 1500 && audio.getAttribute("src")) {
+      const t = audio.currentTime, day = days[qi];
+      pendingSeek = t;
+      audio.src = `${day[trackLang(day)]}#t=${t.toFixed(1)}`;
+      audio.playbackRate = audio.defaultPlaybackRate = cfg.speed;
+    }
+    audio.play().catch(() => {});
+  }
+  function toggle() {
+    if (qi < 0) return start();
+    if (audio.paused) resume(); else audio.pause();
+  }
+  function endDay() {
+    write(POS, { d: days[qi].d, t: 0, done: true });
+    if (qi + 1 < days.length) return load(qi + 1, 0, true);
+    audio.pause();
+    qi = -1; curSeg = null;
+    paint(); dock();
+  }
+  function nextStory() {
+    if (qi < 0) return;
+    const now = audio.currentTime;
+    const n = segs.find(s => s.t > now + 0.5 && included(s));
+    if (n) audio.currentTime = n.t; else endDay();
+  }
+  function prevStory() {
+    if (qi < 0) return;
+    const now = audio.currentTime, cur = segAt(now);
+    if (cur && now - cur.t > 3) { audio.currentTime = cur.t; return; }
+    const before = segs.filter(s => cur && s.t < cur.t && included(s));
+    if (before.length) audio.currentTime = before[before.length - 1].t;
+    else if (qi > 0) { const prev = segsOf(days[qi - 1]).filter(included); load(qi - 1, prev.length ? prev[prev.length - 1].t : 0, true); }
+    else audio.currentTime = 0;
+  }
+  const seekBy = d => { if (qi >= 0) audio.currentTime = Math.max(0, Math.min((audio.duration || 1e9) - 0.5, audio.currentTime + d)); };
+
+  let lastSave = 0;
+  audio.addEventListener("timeupdate", () => {
+    if (qi < 0 || pendingSeek != null) return;   // reloading: don't record the brief 0:00
+    position2LockScreen();
+    const s = segAt(audio.currentTime);
+    if (!included(s)) {   // skipped section: jump past it
+      const n = segs.find(x => x.t > s.t && included(x));
+      if (n) audio.currentTime = n.t; else endDay();
+      return;
+    }
+    if (s !== curSeg) { curSeg = s; meta(); }
+    if (Math.abs(audio.currentTime - lastSave) > 4) {
+      lastSave = audio.currentTime;
+      write(POS, { d: days[qi].d, t: Math.max(0, audio.currentTime - 2), done: false });
+    }
+    paint();
+  });
+  audio.addEventListener("ended", endDay);
+  audio.addEventListener("play", () => {
+    pausedAt = 0;
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing";
+    paint(); dock();
+  });
+  audio.addEventListener("pause", () => {
+    pausedAt = Date.now();
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused";
+    if (qi >= 0) write(POS, { d: days[qi].d, t: Math.max(0, audio.currentTime - 2), done: false });
+    paint();
+  });
+  audio.addEventListener("error", () => {
+    if (qi < 0 || !audio.getAttribute("src")) return;
+    days.splice(qi, 1);              // that day's file is gone: drop it and move on
+    const i = qi; qi = -1;
+    if (i < days.length) load(i, 0, true); else { paint(); dock(); }
+  });
+
+  let lastPos = 0;
+  function position2LockScreen() {   // keeps the lock-screen progress bar honest
+    if (!("mediaSession" in navigator) || !navigator.mediaSession.setPositionState) return;
+    if (Math.abs(audio.currentTime - lastPos) < 5 || !isFinite(audio.duration)) return;
+    lastPos = audio.currentTime;
+    try {
+      navigator.mediaSession.setPositionState({ duration: audio.duration, playbackRate: audio.playbackRate,
+                                                position: Math.min(audio.currentTime, audio.duration) });
+    } catch (e) {}
+  }
+  function meta() {
+    if (!("mediaSession" in navigator) || !window.MediaMetadata || qi < 0) return;
+    const day = days[qi];
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: label(day, curSeg) || "Daily Perspective",
+      artist: "Daily Perspective · " + fmtDay(day.d),
+      album: sectionName(day, curSeg) || "Daily Perspective",
+    });
+  }
+  if ("mediaSession" in navigator) {
+    const on = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on("play", resume);
+    on("pause", () => audio.pause());
+    on("nexttrack", nextStory);        // steering-wheel / lock-screen ⏭ = next story
+    on("previoustrack", prevStory);
+    on("seekbackward", () => seekBy(-15));
+    on("seekforward", () => seekBy(30));
+  }
+
+  // ---------- buttons ----------
+  document.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (b && b.classList.contains("dp-toggle")) return toggle();
+    if (b && b.classList.contains("dp-next")) return nextStory();
+    if (b && b.classList.contains("dp-back")) return seekBy(-15);
+    if (b && b.classList.contains("dp-open")) return openSheet();
+    if (b && b.classList.contains("dp-story")) {
+      const i = days.findIndex(x => x.d === pageDay);
+      const seg = i >= 0 && segsOf(days[i]).find(s => s.id === b.dataset.id);
+      if (seg) load(i, seg.t, true);
+      return;
+    }
+    const link = e.target.closest("nav.days a, footer a");
+    if (link && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      const m = (link.getAttribute("href") || "").match(DAY_LINK);
+      if (m) { e.preventDefault(); go(m[1], true); }
+    }
+  });
+  function storyButtons() {
+    const i = days.findIndex(x => x.d === pageDay);
+    const ids = i >= 0 ? new Set(segsOf(days[i]).map(s => s.id)) : new Set();
+    document.querySelectorAll("li[data-id]").forEach(li => {
+      if (li.querySelector(".dp-story") || !ids.has(li.dataset.id)) return;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "dp-story";
+      b.dataset.id = li.dataset.id;
+      b.innerHTML = svg("play", 14) + (lang() === "zh" ? "从这里开始播放" : "Play from here");
+      li.append(b);
+    });
+  }
+
+  // ---------- settings sheet ----------
+  const sheet = document.createElement("dialog");
+  sheet.className = "dp-sheet";
+  document.body.append(sheet);
+  const podUrl = () => new URL(lang() === "zh" ? "podcast-zh.xml" : "podcast.xml", location.href).href;
+  function openSheet() {
+    const sections = new Map();
+    days.forEach(d => (d.s || []).forEach(s => sections.set(s[0], s)));
+    const opt = (v, t, small) => `<label class="dp-opt"><input type="radio" name="from" value="${v}"${cfg.from === v ? " checked" : ""}><span>${t}${small ? `<small>${small}</small>` : ""}</span></label>`;
+    const dayOptions = days.map(d => `<option value="${d.d}"${d.d === cfg.day ? " selected" : ""}>${fmtDay(d.d)}</option>`).join("");
+    sheet.innerHTML = `<form method="dialog">
+<h3>Listening setup</h3>
+<fieldset><legend>When I press play</legend>
+${opt("resume", "Continue where I left off", "Then every newer day, until I'm caught up")}
+${opt("latest", "Latest briefing only", "Skip anything older")}
+${opt("day", "Start from a day", `<select name="day" aria-label="Start day">${dayOptions}</select>`)}
+</fieldset>
+<fieldset><legend>Language</legend><div class="dp-seg">
+<label><input type="radio" name="lang" value="en"${lang() === "en" ? " checked" : ""}><span>English</span></label>
+<label><input type="radio" name="lang" value="zh"${lang() === "zh" ? " checked" : ""}><span>中文</span></label></div></fieldset>
+<fieldset><legend>Speed</legend><div class="dp-seg">
+${SPEEDS.map(s => `<label><input type="radio" name="speed" value="${s}"${cfg.speed === s ? " checked" : ""}><span>${s}×</span></label>`).join("")}</div></fieldset>
+<fieldset><legend>Sections</legend><div class="dp-seg dp-skip">
+${[...sections.values()].map(s => `<label><input type="checkbox" name="sec" value="${s[0]}"${cfg.skip.includes(s[0]) ? "" : " checked"}><span>${s[1]}</span></label>`).join("")}</div>
+<p class="dp-note">Unchecked sections are skipped automatically.</p></fieldset>
+<fieldset><legend>In the car: use a podcast app</legend>
+<div class="dp-link"><a class="dp-pod" href="${podUrl().replace(/^https?:/, "podcast:")}">Open in Apple Podcasts</a>
+<button type="button" class="dp-copy-feed">Copy feed link</button></div>
+<p class="dp-note">Podcast apps keep playing with the screen locked, work with CarPlay and steering-wheel buttons, and download ahead so dead zones don't matter. Episodes play oldest unplayed first. Uses your language choice above.</p></fieldset>
+<fieldset><legend>Use this setup on another device</legend>
+<div class="dp-link"><button type="button" class="dp-copy">Copy setup link</button></div>
+<p class="dp-note">Open it on your phone, then Share → Add to Home Screen. After that it's one tap to open and one tap to play.</p></fieldset>
+<button class="dp-done" value="done">Done</button></form>`;
+    const f = sheet.querySelector("form");
+    // Picking a date means "start from that day", even if that option wasn't selected yet.
+    f.day.addEventListener("change", () => { f.from.value = "day"; });
+    f.addEventListener("change", () => {
+      const was = { lang: cfg.lang, start: startKey(cfg) };
+      cfg = {
+        lang: f.lang.value, speed: +f.speed.value, from: f.from.value, day: f.day.value,
+        skip: [...f.querySelectorAll('input[name="sec"]')].filter(x => !x.checked).map(x => x.value),
+      };
+      write(SETTINGS, cfg);
+      sheet.querySelector(".dp-pod").href = podUrl().replace(/^https?:/, "podcast:");
+      audio.playbackRate = audio.defaultPlaybackRate = cfg.speed;
+      if (startKey(cfg) !== was.start && cfg.from === "day") {
+        // A chosen start day means "start there": move the listening spot to it.
+        const i = days.findIndex(x => x.d >= cfg.day);
+        write(POS, { d: i >= 0 ? days[i].d : cfg.day, t: 0, done: false });
+        if (qi >= 0) { const wasPlaying = playing(); qi = -1; const p = plan(); load(p.i, p.t, wasPlaying); }
+      } else if (qi >= 0 && was.lang !== cfg.lang) {     // same story, other language
+        const id = curSeg && curSeg.id, wasPlaying = playing();
+        const seg = segsOf(days[qi]).find(s => s.id === id);
+        load(qi, seg ? seg.t : 0, wasPlaying);
+      }
+      paint();
+    });
+    sheet.querySelector(".dp-copy-feed").addEventListener("click", e => {
+      const done = () => { e.target.textContent = "Copied"; setTimeout(() => { e.target.textContent = "Copy feed link"; }, 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(podUrl()).then(done) : Promise.reject())
+        .catch(() => prompt("Copy this feed link:", podUrl()));
+    });
+    sheet.querySelector(".dp-copy").addEventListener("click", e => {
+      const u = new URL(location.href.split("?")[0].replace(/\d{4}-\d{2}-\d{2}\.html$/, ""));
+      u.search = new URLSearchParams({ lang: cfg.lang, speed: cfg.speed,
+        from: cfg.from === "day" ? cfg.day : cfg.from, ...(cfg.skip.length ? { skip: cfg.skip.join(",") } : {}) });
+      const done = () => { e.target.textContent = "Copied"; setTimeout(() => { e.target.textContent = "Copy setup link"; }, 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(u.href).then(done) : Promise.reject())
+        .catch(() => prompt("Copy this link:", u.href));
+    });
+    if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", "");
+  }
+  sheet.addEventListener("click", e => { if (e.target === sheet) sheet.close(); });   // tap outside closes
+
+  // ---------- switching days without reloading (audio keeps playing) ----------
+  async function go(day, push) {
+    if (!day || day === pageDay) return;
+    main.classList.add("swapping");
+    try {
+      const r = await fetch(`${day}.html`, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+      const newMain = doc.querySelector("main"), newHeader = newMain && newMain.querySelector("header");
+      const header = main.querySelector("header");
+      if (!newHeader || !header) throw new Error("unexpected page");
+      [...header.children].forEach(el => { if (el !== controls) el.remove(); });
+      [...newHeader.children].forEach(el => {
+        if (!el.classList.contains("controls")) header.append(document.importNode(el, true));
+      });
+      [...main.children].forEach(el => { if (el !== header) el.remove(); });
+      [...newMain.children].forEach(el => { if (el.tagName !== "HEADER") main.append(document.importNode(el, true)); });
+      pageDay = day;
+      main.dataset.day = day;
+      document.title = doc.title;
+      if (push) history.pushState({ day }, "", `${day}.html${location.search}`);
+      storyButtons();
+      paint();
+      window.scrollTo(0, 0);
+    } catch (e) {
+      location.href = `${day}.html`;
+    } finally {
+      main.classList.remove("swapping");
+    }
+  }
+  history.replaceState({ day: pageDay }, "");
+  window.addEventListener("popstate", e => { if (e.state && e.state.day) go(e.state.day, false); });
+
+  // ---------- go ----------
+  fetch("audio/index.json", { cache: "no-cache" })
+    .then(r => (r.ok ? r.json() : null))
+    .then(m => {
+      if (!m || !Array.isArray(m.days) || !m.days.length) return;
+      days = m.days;
+      storyButtons();
+      paint();
+    })
+    .catch(() => {});
+  document.addEventListener("keydown", e => {
+    if (e.code === "Space" && !/INPUT|SELECT|TEXTAREA|BUTTON/.test(document.activeElement.tagName)) { e.preventDefault(); toggle(); }
+  });
+})();
+</script>
+</body>
+</html>
