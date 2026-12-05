@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily Perspective, 2026-12-05</title>
+<link rel="alternate" type="application/rss+xml" title="Daily Perspective" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;1,7..72,400&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F4F1; --ink:#1E2830; --muted:#5B6770; --rule:#D5DAD6; --link:#1E2830;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --zh:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#151B20;--ink:#E4E8EA;--muted:#9AA6AE;--rule:#2C353C;--link:#E4E8EA;}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.7 var(--serif)}
+main{max-width:48rem;margin:0 auto;padding:3.5rem 1.25rem 4rem}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.date{font:500 .95rem/1.4 var(--sans);color:var(--muted);margin:0 0 1.25rem}
+.bi{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;align-items:start}
+.bi>*,.bi>p.overview{margin:0}
+div.bi:has(>.overview){margin-bottom:1.25rem}
+.zh{font-family:var(--zh)}
+@media (max-width:640px){.bi{grid-template-columns:1fr;row-gap:.3rem}}
+.reflection{font:400 clamp(1.35rem,3.6vw,2.1rem)/1.35 var(--serif);font-style:italic;
+  margin:0;letter-spacing:-.005em;text-wrap:balance}
+header{margin:0 0 3rem}
+.reflection.empty{font-style:normal}
+section{margin:0 0 3rem;padding-left:1.1rem;border-left:3px solid var(--accent)}
+h2{font:600 1.15rem/1.3 var(--sans);margin:0 0 .5rem;color:var(--accent)}
+h2 .zh-name{font-weight:400;color:var(--muted);margin-left:.5rem;font-size:.9em}
+.overview{margin:0 0 1.25rem;color:var(--ink)}
+ol{list-style:none;margin:0;padding:0}
+li{margin:0 0 1.35rem}
+.title{font:600 1.05rem/1.45 var(--sans);margin:0}
+.title-zh{font:600 1.05rem/1.45 var(--zh);margin:0;color:var(--ink)}
+.source{font:400 .85rem/1.4 var(--sans);color:var(--muted);margin:.15rem 0 .35rem}
+.why{margin:0}
+.lens{margin:.35rem 0 0;color:var(--muted);font-style:italic}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin:1.5rem 0 0;font:500 .9rem/1.4 var(--sans)}
+.controls[hidden],.say[hidden]{display:none}
+button,select{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:.3rem .85rem;cursor:pointer}
+button:hover,select:hover{border-color:var(--muted)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.say{font:500 .8rem/1.3 var(--sans);padding:.2rem .7rem;margin-top:.5rem;color:var(--accent);border-color:var(--accent)}
+.say[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+audio{display:block;width:100%;max-width:26rem;height:2.25rem;margin:.5rem 0 .25rem}
+#briefing{flex:1 1 100%;max-width:none;margin:0}
+#briefing[hidden],#say-all[hidden]{display:none}
+#briefing.docked{position:fixed;z-index:10;left:50%;transform:translateX(-50%);
+  bottom:calc(.75rem + env(safe-area-inset-bottom, 0px));width:min(46rem,calc(100% - 1.5rem));
+  height:3rem;border-radius:999px;background:var(--paper);box-shadow:0 4px 18px rgba(0,0,0,.18)}
+body.has-dock main{padding-bottom:6rem}
+footer{border-top:1px solid var(--rule);padding-top:1.5rem;font:400 .9rem/1.6 var(--sans);color:var(--muted)}
+footer h2{color:var(--ink);font-size:.95rem}
+.archive{display:flex;flex-wrap:wrap;gap:.25rem 1rem;padding:0;margin:0;list-style:none}
+.archive li{margin:0}
+.archive a{color:var(--muted)}
+nav.days{display:flex;justify-content:space-between;gap:1rem;margin:.25rem 0 1rem;font:500 .9rem/1.4 var(--sans)}
+nav.days a{color:var(--muted)}
+@media (max-width:480px){main{padding-top:2.25rem}section{padding-left:.85rem}}
+</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Perspective">
+<meta name="theme-color" content="#F2F4F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151B20" media="(prefers-color-scheme: dark)">
+</head>
+<body>
+<main data-day="2026-12-05">
+<header>
+<p class="date">Saturday, December 5, 2026</p>
+<nav class="days" aria-label="Other days"><a href="2026-12-04.html" rel="prev">&larr; Fri, Dec 4</a><span></span></nav>
+<div class="bi"><p class="reflection">Behind each headline—a locked-down phone, a missed paycheck, a contested vote—is someone navigating uncertainty much like you. What would it mean to design systems, and days, around their dignity rather than your convenience?</p><p class="reflection zh">每条新闻背后——一部被锁定的手机、一张延误的薪资支票、一场争议的投票——都有某个人在经历与你相似的不确定性。如果我们围绕他们的尊严而非你的便利来设计系统和日常，那将意味着什么？</p></div>
+<div class="controls" hidden>
+<script type="application/json" id="audio-at">{"en":{"top":0.0,"ai":16.63,"s0-0":18.1,"s0-1":24.69,"s0-2":27.38,"s0-3":32.21,"s0-4":38.88,"tech":45.92,"s1-0":72.88,"s1-1":101.02,"s1-2":128.84,"s1-3":154.7,"s1-4":182.27,"world":211.86,"s2-0":235.27,"s2-1":260.77,"s2-2":290.55,"s2-3":316.51,"s2-4":346.73,"economy":372.66,"s3-0":395.23,"s3-1":421.73,"s3-2":446.02,"s3-3":468.62,"s3-4":489.77,"perspective":512.45},"zh":{"top":0.0,"ai":17.4,"s0-0":19.19,"s0-1":23.43,"s0-2":25.76,"s0-3":30.35,"s0-4":34.27,"tech":40.58,"s1-0":63.5,"s1-1":84.37,"s1-2":107.03,"s1-3":129.81,"s1-4":152.27,"world":179.13,"s2-0":200.2,"s2-1":224.18,"s2-2":252.18,"s2-3":275.62,"s2-4":301.25,"economy":323.08,"s3-0":342.64,"s3-1":366.5,"s3-2":387.62,"s3-3":405.36,"s3-4":424.41,"perspective":445.05}}</script>
+</div>
+</header>
+<section style="--accent:#2F6690" aria-labelledby="h-ai" data-id="ai" data-en="AI. " data-zh="">
+<h2 id="h-ai">AI <span class="zh-name">人工智能</span></h2>
+
+<ol>
+<li data-id="s0-0" data-en="Joint statement from Anthropic and OpenAI on recent advances in cryptography." data-zh="Anthropic和OpenAI关于密码学最新进展的联合声明。">
+<div class="bi">
+<p class="title"><a href="https://www.anthropic.com/news/joint-statement-cryptography">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></p>
+<p class="title-zh">Anthropic和OpenAI关于密码学最新进展的联合声明</p>
+</div>
+<p class="source">Hacker News - Newest: &quot;&quot;AI&quot; &quot;LLM&quot; &quot;Anthropic&quot; &quot;OpenAI&quot;&quot;</p>
+<p class="why">https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 169 # Comments: 132</p>
+</li>
+<li data-id="s0-1" data-en="Jensen Huang does not recall." data-zh="詹森·黄不记得了。">
+<div class="bi">
+<p class="title"><a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/">Jensen Huang does not recall</a></p>
+<p class="title-zh">詹森·黄不记得了</p>
+</div>
+<p class="source">AI News &amp; Artificial Intelligence | TechCrunch</p>
+<p class="why">Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.</p>
+</li>
+<li data-id="s0-2" data-en="How to train your robot, with Odyssey CEO Oliver Cameron." data-zh="如何训练你的机器人，与Odyssey首席执行官Oliver Cameron对谈。">
+<div class="bi">
+<p class="title"><a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation">How to train your robot, with Odyssey CEO Oliver Cameron</a></p>
+<p class="title-zh">如何训练你的机器人，与Odyssey首席执行官Oliver Cameron对谈</p>
+</div>
+<p class="source">AI | The Verge</p>
+<p class="why">We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]</p>
+</li>
+<li data-id="s0-3" data-en="OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]." data-zh="OpenAI：光滑四维庞加莱猜想被证伪[PDF]。">
+<div class="bi">
+<p class="title"><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf">OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]</a></p>
+<p class="title-zh">OpenAI：光滑四维庞加莱猜想被证伪[PDF]</p>
+</div>
+<p class="source">Hacker News - Newest: &quot;&quot;AI&quot; &quot;LLM&quot; &quot;Anthropic&quot; &quot;OpenAI&quot;&quot;</p>
+<p class="why">https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 246 # Comments: 152</p>
+</li>
+<li data-id="s0-4" data-en="In new SEC filing, Nvidia faults its own bosses as Huang probe continues." data-zh="英伟达在新SEC文件中指责自家管理层，黄的调查继续进行。">
+<div class="bi">
+<p class="title"><a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/">In new SEC filing, Nvidia faults its own bosses as Huang probe continues</a></p>
+<p class="title-zh">英伟达在新SEC文件中指责自家管理层，黄的调查继续进行</p>
+</div>
+<p class="source">AI News &amp; Artificial Intelligence | TechCrunch</p>
+<p class="why">Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;</p>
+</li>
+</ol></section>
+<section style="--accent:#3A7D7C" aria-labelledby="h-tech" data-id="tech" data-en="Tech &amp; engineering. Today&#x27;s engineering news centers on security defaults and platform control: SSH is shifting its default encryption, Google is tightening Android lockout for alternative OSes, and Chrome is accelerating post-quantum certificate changes. Meanwhile, California moves to guarantee human customer support, and Europe debates its own human spaceflight ambitions." data-zh="科技与工程。今日工程新闻的焦点是安全默认设置和平台控制：SSH正在改变其默认加密方式，谷歌正在收紧安卓系统对替代操作系统的封锁，Chrome正在加快后量子证书变更。与此同时，加州采取行动保障人工客服，欧洲也在讨论自身的载人航天野心。">
+<h2 id="h-tech">Tech &amp; engineering <span class="zh-name">科技与工程</span></h2>
+<div class="bi"><p class="overview">Today&#x27;s engineering news centers on security defaults and platform control: SSH is shifting its default encryption, Google is tightening Android lockout for alternative OSes, and Chrome is accelerating post-quantum certificate changes. Meanwhile, California moves to guarantee human customer support, and Europe debates its own human spaceflight ambitions.</p><p class="overview zh">今日工程新闻的焦点是安全默认设置和平台控制：SSH正在改变其默认加密方式，谷歌正在收紧安卓系统对替代操作系统的封锁，Chrome正在加快后量子证书变更。与此同时，加州采取行动保障人工客服，欧洲也在讨论自身的载人航天野心。</p></div>
+<ol>
+<li data-id="s1-0" data-en="OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;. OpenSSH changing its default key generation to ECDSA NISTP384 is a significant shift in baseline security practice that will affect millions of servers and dev workflows. System administrators and anyone managing legacy SSH infrastructure will need to understand compatibility implications." data-zh="OpenSSH：&quot;将默认生成的密钥类型改为ECDSA NISTP384&quot;。OpenSSH改变其默认密钥生成方式为ECDSA NISTP384，这是基础安全实践的重大转变，将影响数百万台服务器和开发工作流。系统管理员和任何管理遗留SSH基础设施的人需要理解兼容性影响。">
+<div class="bi">
+<p class="title"><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</a></p>
+<p class="title-zh">OpenSSH：&quot;将默认生成的密钥类型改为ECDSA NISTP384&quot;</p>
+</div>
+<p class="source">Hacker News: Front Page</p>
+<div class="bi"><p class="why">OpenSSH changing its default key generation to ECDSA NISTP384 is a significant shift in baseline security practice that will affect millions of servers and dev workflows.</p><p class="why zh">OpenSSH改变其默认密钥生成方式为ECDSA NISTP384，这是基础安全实践的重大转变，将影响数百万台服务器和开发工作流。</p></div>
+<div class="bi"><p class="lens">System administrators and anyone managing legacy SSH infrastructure will need to understand compatibility implications.</p><p class="lens zh">系统管理员和任何管理遗留SSH基础设施的人需要理解兼容性影响。</p></div>
+</li>
+<li data-id="s1-1" data-en="Google Play Integrity locks out alternative operating systems. Google&#x27;s Play Integrity API increasingly blocks alternative Android OSes and rooted devices from banking, payment, and other apps, raising concerns about platform lock-in and user freedom. Users of de-Googled or custom Android builds, and privacy-focused users, are most affected by losing access to essential apps." data-zh="谷歌Play Integrity封锁替代操作系统。谷歌的Play Integrity API越来越多地阻止替代安卓操作系统和已Root设备访问银行、支付等应用，引发对平台锁定和用户自由的担忧。使用去谷歌化或自定义安卓系统的用户以及隐私注重的用户受影响最大，失去了对必要应用的访问权限。">
+<div class="bi">
+<p class="title"><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Google Play Integrity locks out alternative operating systems</a></p>
+<p class="title-zh">谷歌Play Integrity封锁替代操作系统</p>
+</div>
+<p class="source">Hacker News: Front Page</p>
+<div class="bi"><p class="why">Google&#x27;s Play Integrity API increasingly blocks alternative Android OSes and rooted devices from banking, payment, and other apps, raising concerns about platform lock-in and user freedom.</p><p class="why zh">谷歌的Play Integrity API越来越多地阻止替代安卓操作系统和已Root设备访问银行、支付等应用，引发对平台锁定和用户自由的担忧。</p></div>
+<div class="bi"><p class="lens">Users of de-Googled or custom Android builds, and privacy-focused users, are most affected by losing access to essential apps.</p><p class="lens zh">使用去谷歌化或自定义安卓系统的用户以及隐私注重的用户受影响最大，失去了对必要应用的访问权限。</p></div>
+</li>
+<li data-id="s1-2" data-en="Chrome will stop trusting popular HTTPS certificates in March. Chrome&#x27;s accelerated move to drop trust in popular HTTPS certificates signals a broader industry push toward post-quantum cryptography, with real deadlines for certificate authorities and site operators. Website operators and smaller CAs may face scrambling to meet new technical requirements." data-zh="Chrome将在3月停止信任流行的HTTPS证书。Chrome加速停止信任流行HTTPS证书的举动，标志着整个行业朝着后量子密码学的广泛推进，对证书颁发机构和网站运营者设置了真实的截止期限。网站运营者和较小的证书颁发机构可能面临匆忙满足新技术要求的局面。">
+<div class="bi">
+<p class="title"><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Chrome will stop trusting popular HTTPS certificates in March</a></p>
+<p class="title-zh">Chrome将在3月停止信任流行的HTTPS证书</p>
+</div>
+<p class="source">Ars Technica</p>
+<div class="bi"><p class="why">Chrome&#x27;s accelerated move to drop trust in popular HTTPS certificates signals a broader industry push toward post-quantum cryptography, with real deadlines for certificate authorities and site operators.</p><p class="why zh">Chrome加速停止信任流行HTTPS证书的举动，标志着整个行业朝着后量子密码学的广泛推进，对证书颁发机构和网站运营者设置了真实的截止期限。</p></div>
+<div class="bi"><p class="lens">Website operators and smaller CAs may face scrambling to meet new technical requirements.</p><p class="lens zh">网站运营者和较小的证书颁发机构可能面临匆忙满足新技术要求的局面。</p></div>
+</li>
+<li data-id="s1-3" data-en="California to require businesses to provide customers with human support. California&#x27;s new law requiring businesses to offer human support within 15 minutes starting 2027 is a direct regulatory response to consumer frustration with chatbot-only service. Elderly, disabled, or non-tech-savvy customers who struggle most with automated systems stand to benefit directly." data-zh="加州要求企业向客户提供人工支持。加州新法要求企业从2027年起在15分钟内提供人工支持，这是对消费者对纯聊天机器人服务感到沮丧的直接监管回应。在自动化系统中挣扎最多的老年人、残疾人或不擅长技术的客户将直接受益。">
+<div class="bi">
+<p class="title"><a href="https://calmatters.digitaldemocracy.org/bills/b-29278">California to require businesses to provide customers with human support</a></p>
+<p class="title-zh">加州要求企业向客户提供人工支持</p>
+</div>
+<p class="source">Hacker News: Front Page</p>
+<div class="bi"><p class="why">California&#x27;s new law requiring businesses to offer human support within 15 minutes starting 2027 is a direct regulatory response to consumer frustration with chatbot-only service.</p><p class="why zh">加州新法要求企业从2027年起在15分钟内提供人工支持，这是对消费者对纯聊天机器人服务感到沮丧的直接监管回应。</p></div>
+<div class="bi"><p class="lens">Elderly, disabled, or non-tech-savvy customers who struggle most with automated systems stand to benefit directly.</p><p class="lens zh">在自动化系统中挣扎最多的老年人、残疾人或不擅长技术的客户将直接受益。</p></div>
+</li>
+<li data-id="s1-4" data-en="The European Space Agency is seeking its own human spaceflight program. ESA&#x27;s push for an independent human spaceflight program reflects growing uncertainty about relying on US and Russian partners, a notable infrastructure and geopolitical shift in space capability. European taxpayers and scientists who want independent access to space, rather than dependence on SpaceX or Roscosmos, are the stakeholders here." data-zh="欧洲航天局寻求独立的载人航天计划。欧洲航天局推动独立载人航天计划，反映了对依赖美国和俄罗斯合作伙伴的日益增长的不确定性，这是太空能力中的重大基础设施和地缘政治转变。希望获得独立太空访问权而非依赖SpaceX或俄罗斯航天公司的欧洲纳税人和科学家是这里的利益相关者。">
+<div class="bi">
+<p class="title"><a href="https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/">The European Space Agency is seeking its own human spaceflight program</a></p>
+<p class="title-zh">欧洲航天局寻求独立的载人航天计划</p>
+</div>
+<p class="source">Ars Technica</p>
+<div class="bi"><p class="why">ESA&#x27;s push for an independent human spaceflight program reflects growing uncertainty about relying on US and Russian partners, a notable infrastructure and geopolitical shift in space capability.</p><p class="why zh">欧洲航天局推动独立载人航天计划，反映了对依赖美国和俄罗斯合作伙伴的日益增长的不确定性，这是太空能力中的重大基础设施和地缘政治转变。</p></div>
+<div class="bi"><p class="lens">European taxpayers and scientists who want independent access to space, rather than dependence on SpaceX or Roscosmos, are the stakeholders here.</p><p class="lens zh">希望获得独立太空访问权而非依赖SpaceX或俄罗斯航天公司的欧洲纳税人和科学家是这里的利益相关者。</p></div>
+</li>
+</ol></section>
+<section style="--accent:#8C3F5D" aria-labelledby="h-world" data-id="world" data-en="War, conflict &amp; humanity. Violence against civilians continues in Nigeria and Pakistan, while under-reported crises in Yemen, Gaza, and Papua deserve more attention. Meanwhile, a contested election in The Gambia and a controversial US execution raise broader questions about governance and human rights." data-zh="战争、冲突与人道议题。尼日利亚和巴基斯坦针对平民的暴力事件继续，而也门、加沙和巴布亚新几内亚的被低估报道的危机值得更多关注。与此同时，冈比亚的争议选举和美国的一场争议处决引发了关于治理和人权的更广泛问题。">
+<h2 id="h-world">War, conflict &amp; humanity <span class="zh-name">战争、冲突与人道议题</span></h2>
+<div class="bi"><p class="overview">Violence against civilians continues in Nigeria and Pakistan, while under-reported crises in Yemen, Gaza, and Papua deserve more attention. Meanwhile, a contested election in The Gambia and a controversial US execution raise broader questions about governance and human rights.</p><p class="overview zh">尼日利亚和巴基斯坦针对平民的暴力事件继续，而也门、加沙和巴布亚新几内亚的被低估报道的危机值得更多关注。与此同时，冈比亚的争议选举和美国的一场争议处决引发了关于治理和人权的更广泛问题。</p></div>
+<ol>
+<li data-id="s2-0" data-en="Armed men kill at least 30 in village attacks in central Nigeria. Armed attackers killed at least 30 people in central Nigeria, forcing thousands to flee ahead of elections, highlighting an escalating security crisis that rarely makes global headlines. Displaced families in Plateau State face the immediate threat of further violence and loss of home and livelihood." data-zh="武装分子在尼日利亚中部村庄袭击中杀死至少30人。武装袭击者在尼日利亚中部杀害了至少30人，迫使数千人在选举前逃离，凸显了一场在全球头条很少出现的不断升级的安全危机。高原州的流离失所家庭面临进一步暴力和失去家园及生计的直接威胁。">
+<div class="bi">
+<p class="title"><a href="https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss">Armed men kill at least 30 in village attacks in central Nigeria</a></p>
+<p class="title-zh">武装分子在尼日利亚中部村庄袭击中杀死至少30人</p>
+</div>
+<p class="source">Al Jazeera – Breaking News, World News and Video from Al…</p>
+<div class="bi"><p class="why">Armed attackers killed at least 30 people in central Nigeria, forcing thousands to flee ahead of elections, highlighting an escalating security crisis that rarely makes global headlines.</p><p class="why zh">武装袭击者在尼日利亚中部杀害了至少30人，迫使数千人在选举前逃离，凸显了一场在全球头条很少出现的不断升级的安全危机。</p></div>
+<div class="bi"><p class="lens">Displaced families in Plateau State face the immediate threat of further violence and loss of home and livelihood.</p><p class="lens zh">高原州的流离失所家庭面临进一步暴力和失去家园及生计的直接威胁。</p></div>
+</li>
+<li data-id="s2-1" data-en="Yemen catastrophe warnings, Israel’s UNRWA hitlist, and unrest in Papua: The Cheat Sheet. This roundup flags worsening Yemen conditions, Israel&#x27;s targeting of UNRWA aid staff, and unrest in Papua—three crises that get a fraction of the coverage larger conflicts receive. Civilians in Yemen, Gaza-area aid workers, and Papuan communities are bearing consequences largely invisible in mainstream coverage." data-zh="也门灾难警告、以色列的UNRWA黑名单和巴布亚新几内亚骚乱：速览。这份综述提示了恶化的也门局势、以色列针对UNRWA救援人员的行动，以及巴布亚新几内亚的骚乱——三场获得报道覆盖率远低于更大规模冲突的危机。也门的平民、加沙地区的援助工作者和巴布亚新几内亚社区正在承受在主流媒体报道中基本不可见的后果。">
+<div class="bi">
+<p class="title"><a href="https://www.thenewhumanitarian.org/news/2026/12/04/yemen-catastrophe-warnings-israel-unrwa-hitlist-unrest-papua-cheat-sheet">Yemen catastrophe warnings, Israel’s UNRWA hitlist, and unrest in Papua: The Cheat Sheet</a></p>
+<p class="title-zh">也门灾难警告、以色列的UNRWA黑名单和巴布亚新几内亚骚乱：速览</p>
+</div>
+<p class="source">The New Humanitarian</p>
+<div class="bi"><p class="why">This roundup flags worsening Yemen conditions, Israel&#x27;s targeting of UNRWA aid staff, and unrest in Papua—three crises that get a fraction of the coverage larger conflicts receive.</p><p class="why zh">这份综述提示了恶化的也门局势、以色列针对UNRWA救援人员的行动，以及巴布亚新几内亚的骚乱——三场获得报道覆盖率远低于更大规模冲突的危机。</p></div>
+<div class="bi"><p class="lens">Civilians in Yemen, Gaza-area aid workers, and Papuan communities are bearing consequences largely invisible in mainstream coverage.</p><p class="lens zh">也门的平民、加沙地区的援助工作者和巴布亚新几内亚社区正在承受在主流媒体报道中基本不可见的后果。</p></div>
+</li>
+<li data-id="s2-2" data-en="Three foreigners among eight killed in militant attack on Pakistan mine. A militant attack on a major mining project killed eight people, including foreign nationals, and took hostages, underscoring instability in Balochistan tied to resource extraction disputes. Local Baloch communities, who have long contested the mine&#x27;s presence, are rarely heard from in coverage of such attacks." data-zh="三名外国人在巴基斯坦矿场武装袭击中被杀，共8人丧生。对一个主要采矿项目的武装袭击造成8人死亡（包括外国人）并扣押人质，凸显了与资源开采争议相关的俾路支省不稳定局势。长期争议该矿场存在的当地俾路支社区在此类袭击的报道中很少被听到。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss">Three foreigners among eight killed in militant attack on Pakistan mine</a></p>
+<p class="title-zh">三名外国人在巴基斯坦矿场武装袭击中被杀，共8人丧生</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">A militant attack on a major mining project killed eight people, including foreign nationals, and took hostages, underscoring instability in Balochistan tied to resource extraction disputes.</p><p class="why zh">对一个主要采矿项目的武装袭击造成8人死亡（包括外国人）并扣押人质，凸显了与资源开采争议相关的俾路支省不稳定局势。</p></div>
+<div class="bi"><p class="lens">Local Baloch communities, who have long contested the mine&#x27;s presence, are rarely heard from in coverage of such attacks.</p><p class="lens zh">长期争议该矿场存在的当地俾路支社区在此类袭击的报道中很少被听到。</p></div>
+</li>
+<li data-id="s2-3" data-en="Fort Hood attacker&#x27;s execution set to go ahead after Supreme Court refused to grant delay. The first US military firing squad execution since 1945 reopens debate about capital punishment methods and justice for the 2009 Fort Hood massacre victims. Families of the 13 soldiers killed in 2009 have waited over a decade for this resolution, while debate continues over execution methods themselves." data-zh="胡德堡袭击者的处决在最高法院拒绝延迟后即将进行。美国自1945年以来首次军事行刑队处决，重新引发了关于死刑方式和2009年胡德堡大屠杀受害者司法的辩论。2009年13名士兵遇害的家属已等待了十多年才有这个结果，同时对处决方法本身的辩论仍在继续。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&amp;at_campaign=rss">Fort Hood attacker&#x27;s execution set to go ahead after Supreme Court refused to grant delay</a></p>
+<p class="title-zh">胡德堡袭击者的处决在最高法院拒绝延迟后即将进行</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">The first US military firing squad execution since 1945 reopens debate about capital punishment methods and justice for the 2009 Fort Hood massacre victims.</p><p class="why zh">美国自1945年以来首次军事行刑队处决，重新引发了关于死刑方式和2009年胡德堡大屠杀受害者司法的辩论。</p></div>
+<div class="bi"><p class="lens">Families of the 13 soldiers killed in 2009 have waited over a decade for this resolution, while debate continues over execution methods themselves.</p><p class="lens zh">2009年13名士兵遇害的家属已等待了十多年才有这个结果，同时对处决方法本身的辩论仍在继续。</p></div>
+</li>
+<li data-id="s2-4" data-en="Polls close in The Gambia as Adama Barrow seeks third term. Gambians vote amid economic hardship and stalled democratic reforms, testing whether the country&#x27;s fragile post-dictatorship progress continues. Ordinary voters weighing daily economic struggles against uncertain democratic gains, a dynamic often overshadowed by larger global elections." data-zh="冈比亚投票结束，阿达玛·巴罗寻求第三任期。冈比亚人在经济困难和停滞的民主改革中投票，考验该国脆弱的后独裁进展是否继续。普通选民权衡日常经济困难与不确定的民主收益，这种动态经常被更大的全球选举所掩盖。">
+<div class="bi">
+<p class="title"><a href="https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss">Polls close in The Gambia as Adama Barrow seeks third term</a></p>
+<p class="title-zh">冈比亚投票结束，阿达玛·巴罗寻求第三任期</p>
+</div>
+<p class="source">Al Jazeera – Breaking News, World News and Video from Al…</p>
+<div class="bi"><p class="why">Gambians vote amid economic hardship and stalled democratic reforms, testing whether the country&#x27;s fragile post-dictatorship progress continues.</p><p class="why zh">冈比亚人在经济困难和停滞的民主改革中投票，考验该国脆弱的后独裁进展是否继续。</p></div>
+<div class="bi"><p class="lens">Ordinary voters weighing daily economic struggles against uncertain democratic gains, a dynamic often overshadowed by larger global elections.</p><p class="lens zh">普通选民权衡日常经济困难与不确定的民主收益，这种动态经常被更大的全球选举所掩盖。</p></div>
+</li>
+</ol></section>
+<section style="--accent:#5A7B3A" aria-labelledby="h-economy" data-id="economy" data-en="Economy. US job growth unexpectedly shrank in November, raising the stakes for this week&#x27;s Federal Reserve rate decision, while AI-related jitters hit Nvidia and dragged down broader markets. In the UK, a pension cyber-attack and a resolved miners&#x27; pension dispute both touch ordinary savers&#x27; finances." data-zh="经济。美国11月就业增长出人意料地萎缩，提高了本周美联储降息决议的赌注，同时与AI相关的不安情绪重创英伟达并拖累更广泛的市场。在英国，养老金网络攻击和已解决的矿工养老金纠纷都影响普通储户的财务。">
+<h2 id="h-economy">Economy <span class="zh-name">经济</span></h2>
+<div class="bi"><p class="overview">US job growth unexpectedly shrank in November, raising the stakes for this week&#x27;s Federal Reserve rate decision, while AI-related jitters hit Nvidia and dragged down broader markets. In the UK, a pension cyber-attack and a resolved miners&#x27; pension dispute both touch ordinary savers&#x27; finances.</p><p class="overview zh">美国11月就业增长出人意料地萎缩，提高了本周美联储降息决议的赌注，同时与AI相关的不安情绪重创英伟达并拖累更广泛的市场。在英国，养老金网络攻击和已解决的矿工养老金纠纷都影响普通储户的财务。</p></div>
+<ol>
+<li data-id="s3-0" data-en="Surprise 6,000 fall in US jobs in November ahead of Fed rate decision. A surprise loss of jobs instead of expected growth signals real labor market weakness and will heavily influence the Fed&#x27;s upcoming interest rate decision, affecting borrowing costs for everyone. Workers facing layoffs or hiring freezes, and anyone with a mortgage or loan tied to Fed rates." data-zh="美联储降息决议前11月美国就业意外下降6000人。预期就业增长反而下降，这表明真实的劳动力市场疲软，将对美联储即将做出的利率决议产生重大影响，影响每个人的借贷成本。面临裁员或招聘冻结的工作者，以及任何抵押贷款或贷款与美联储利率挂钩的人。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&amp;at_campaign=rss">Surprise 6,000 fall in US jobs in November ahead of Fed rate decision</a></p>
+<p class="title-zh">美联储降息决议前11月美国就业意外下降6000人</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">A surprise loss of jobs instead of expected growth signals real labor market weakness and will heavily influence the Fed&#x27;s upcoming interest rate decision, affecting borrowing costs for everyone.</p><p class="why zh">预期就业增长反而下降，这表明真实的劳动力市场疲软，将对美联储即将做出的利率决议产生重大影响，影响每个人的借贷成本。</p></div>
+<div class="bi"><p class="lens">Workers facing layoffs or hiring freezes, and anyone with a mortgage or loan tied to Fed rates.</p><p class="lens zh">面临裁员或招聘冻结的工作者，以及任何抵押贷款或贷款与美联储利率挂钩的人。</p></div>
+</li>
+<li data-id="s3-1" data-en="Nvidia shares tumble and US markets slide on ongoing AI concerns. A market-wide slide driven by AI sector concerns shows how concentrated tech bets (especially in Nvidia) can ripple into retirement accounts and broader investor confidence. Everyday savers with index funds or pensions exposed to tech-heavy markets." data-zh="英伟达股价暴跌，美国市场因持续AI担忧而滑落。由AI行业担忧驱动的市场范围内滑落表明，集中的科技投资（尤其是英伟达）如何能波及退休账户和更广泛的投资者信心。持有指数基金或养老金且暴露于科技重型市场的日常储户。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss">Nvidia shares tumble and US markets slide on ongoing AI concerns</a></p>
+<p class="title-zh">英伟达股价暴跌，美国市场因持续AI担忧而滑落</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">A market-wide slide driven by AI sector concerns shows how concentrated tech bets (especially in Nvidia) can ripple into retirement accounts and broader investor confidence.</p><p class="why zh">由AI行业担忧驱动的市场范围内滑落表明，集中的科技投资（尤其是英伟达）如何能波及退休账户和更广泛的投资者信心。</p></div>
+<div class="bi"><p class="lens">Everyday savers with index funds or pensions exposed to tech-heavy markets.</p><p class="lens zh">持有指数基金或养老金且暴露于科技重型市场的日常储户。</p></div>
+</li>
+<li data-id="s3-2" data-en="Jensen Huang says AI chips were smuggled into China in bruising Senate hearing. Congressional scrutiny of Nvidia&#x27;s chip exports to China highlights how national security and trade policy are now deeply entangled with the AI industry&#x27;s fate. Workers and economies on both sides of the US-China tech rivalry." data-zh="詹森·黄在参议院艰苦听证会上称AI芯片被走私进中国。国会对英伟达芯片出口中国的审查凸显了国家安全和贸易政策如何与AI行业的命运深度纠缠。美中科技竞争两边的工作者和经济。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a></p>
+<p class="title-zh">詹森·黄在参议院艰苦听证会上称AI芯片被走私进中国</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">Congressional scrutiny of Nvidia&#x27;s chip exports to China highlights how national security and trade policy are now deeply entangled with the AI industry&#x27;s fate.</p><p class="why zh">国会对英伟达芯片出口中国的审查凸显了国家安全和贸易政策如何与AI行业的命运深度纠缠。</p></div>
+<div class="bi"><p class="lens">Workers and economies on both sides of the US-China tech rivalry.</p><p class="lens zh">美中科技竞争两边的工作者和经济。</p></div>
+</li>
+<li data-id="s3-3" data-en="Wall Street to launch all-night share trading. The shift to round-the-clock stock trading marks a structural change in how markets operate, potentially increasing volatility and access but also risk for retail investors. Everyday retail investors who may feel pressure to monitor markets constantly." data-zh="华尔街将启动全夜股票交易。转向全天候股票交易标志着市场运作方式的结构性变化，可能会增加波动性和散户投资者的准入，但也增加了风险。可能感到压力要持续监控市场的日常散户投资者。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&amp;at_campaign=rss">Wall Street to launch all-night share trading</a></p>
+<p class="title-zh">华尔街将启动全夜股票交易</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">The shift to round-the-clock stock trading marks a structural change in how markets operate, potentially increasing volatility and access but also risk for retail investors.</p><p class="why zh">转向全天候股票交易标志着市场运作方式的结构性变化，可能会增加波动性和散户投资者的准入，但也增加了风险。</p></div>
+<div class="bi"><p class="lens">Everyday retail investors who may feel pressure to monitor markets constantly.</p><p class="lens zh">可能感到压力要持续监控市场的日常散户投资者。</p></div>
+</li>
+<li data-id="s3-4" data-en="State pension and child maintenance sites back online after cyber-attack. A cyber-attack knocking out state pension and child maintenance services shows how digital fragility can directly disrupt people&#x27;s access to essential income support. Pensioners and parents relying on these payments who faced sudden uncertainty." data-zh="网络攻击后州养老金和儿童赡养费网站恢复在线。网络攻击导致州养老金和儿童赡养费服务中断，显示数字脆弱性如何能直接中断人们对基本收入支持的访问。依赖这些款项的退休人员和父母面临了突然的不确定性。">
+<div class="bi">
+<p class="title"><a href="https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&amp;at_campaign=rss">State pension and child maintenance sites back online after cyber-attack</a></p>
+<p class="title-zh">网络攻击后州养老金和儿童赡养费网站恢复在线</p>
+</div>
+<p class="source">BBC News</p>
+<div class="bi"><p class="why">A cyber-attack knocking out state pension and child maintenance services shows how digital fragility can directly disrupt people&#x27;s access to essential income support.</p><p class="why zh">网络攻击导致州养老金和儿童赡养费服务中断，显示数字脆弱性如何能直接中断人们对基本收入支持的访问。</p></div>
+<div class="bi"><p class="lens">Pensioners and parents relying on these payments who faced sudden uncertainty.</p><p class="lens zh">依赖这些款项的退休人员和父母面临了突然的不确定性。</p></div>
+</li>
+</ol></section>
+
+<footer>
+<h2>Other days</h2>
+<ul class="archive"><li><a href="2026-12-04.html">Fri, Dec 4</a></li><li><a href="2026-12-03.html">Thu, Dec 3</a></li><li><a href="2026-12-01.html">Tue, Dec 1</a></li><li><a href="2026-11-30.html">Mon, Nov 30</a></li><li><a href="2026-11-29.html">Sun, Nov 29</a></li><li><a href="2026-11-28.html">Sat, Nov 28</a></li><li><a href="2026-11-27.html">Fri, Nov 27</a></li><li><a href="2026-11-26.html">Thu, Nov 26</a></li><li><a href="2026-11-25.html">Wed, Nov 25</a></li><li><a href="2026-11-24.html">Tue, Nov 24</a></li><li><a href="2026-11-23.html">Mon, Nov 23</a></li><li><a href="2026-11-22.html">Sun, Nov 22</a></li><li><a href="2026-11-21.html">Sat, Nov 21</a></li><li><a href="2026-11-20.html">Fri, Nov 20</a></li><li><a href="2026-11-19.html">Thu, Nov 19</a></li><li><a href="2026-11-18.html">Wed, Nov 18</a></li><li><a href="2026-11-17.html">Tue, Nov 17</a></li><li><a href="2026-11-16.html">Mon, Nov 16</a></li><li><a href="2026-11-15.html">Sun, Nov 15</a></li><li><a href="2026-11-14.html">Sat, Nov 14</a></li><li><a href="2026-11-13.html">Fri, Nov 13</a></li><li><a href="2026-11-12.html">Thu, Nov 12</a></li><li><a href="2026-11-11.html">Wed, Nov 11</a></li><li><a href="2026-11-10.html">Tue, Nov 10</a></li><li><a href="2026-11-09.html">Mon, Nov 9</a></li><li><a href="2026-11-08.html">Sun, Nov 8</a></li><li><a href="2026-11-07.html">Sat, Nov 7</a></li><li><a href="2026-11-06.html">Fri, Nov 6</a></li><li><a href="2026-11-05.html">Thu, Nov 5</a></li><li><a href="2026-11-04.html">Wed, Nov 4</a></li><li><a href="2026-11-03.html">Tue, Nov 3</a></li><li><a href="2026-11-02.html">Mon, Nov 2</a></li><li><a href="2026-11-01.html">Sun, Nov 1</a></li><li><a href="2026-10-31.html">Sat, Oct 31</a></li><li><a href="2026-10-30.html">Fri, Oct 30</a></li><li><a href="2026-10-29.html">Thu, Oct 29</a></li><li><a href="2026-10-28.html">Wed, Oct 28</a></li><li><a href="2026-10-27.html">Tue, Oct 27</a></li><li><a href="2026-10-26.html">Mon, Oct 26</a></li><li><a href="2026-10-25.html">Sun, Oct 25</a></li><li><a href="2026-10-24.html">Sat, Oct 24</a></li><li><a href="2026-10-23.html">Fri, Oct 23</a></li><li><a href="2026-10-22.html">Thu, Oct 22</a></li><li><a href="2026-10-21.html">Wed, Oct 21</a></li><li><a href="2026-10-20.html">Tue, Oct 20</a></li><li><a href="2026-10-19.html">Mon, Oct 19</a></li><li><a href="2026-10-18.html">Sun, Oct 18</a></li><li><a href="2026-10-17.html">Sat, Oct 17</a></li><li><a href="2026-10-16.html">Fri, Oct 16</a></li><li><a href="2026-10-15.html">Thu, Oct 15</a></li><li><a href="2026-10-14.html">Wed, Oct 14</a></li><li><a href="2026-10-13.html">Tue, Oct 13</a></li><li><a href="2026-10-12.html">Mon, Oct 12</a></li><li><a href="2026-10-11.html">Sun, Oct 11</a></li><li><a href="2026-10-10.html">Sat, Oct 10</a></li><li><a href="2026-10-09.html">Fri, Oct 9</a></li><li><a href="2026-10-08.html">Thu, Oct 8</a></li><li><a href="2026-10-07.html">Wed, Oct 7</a></li><li><a href="2026-10-06.html">Tue, Oct 6</a></li><li><a href="2026-10-05.html">Mon, Oct 5</a></li></ul>
+<p>Subscribe in any reader with <a href="feed.xml">feed.xml</a>.</p>
+</footer>
+</main>
+<script>
+(() => {
+  const main = document.querySelector("main");
+  const controls = document.querySelector(".controls");
+  if (!main || !controls || !window.fetch) return;
+
+  // ---------- settings (prepared once, remembered on this device) ----------
+  const SETTINGS = "dp-settings-v1", POS = "dp-position-v1";
+  const read = (k, d) => { try { return { ...d, ...JSON.parse(localStorage.getItem(k) || "{}") }; } catch (e) { return d; } };
+  const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const SPEEDS = [1, 1.15, 1.25, 1.5];
+  let cfg = read(SETTINGS, { lang: "en", speed: 1, from: "resume", day: "", skip: [] });
+  try { const old = localStorage.getItem("say-lang"); if (old && !localStorage.getItem(SETTINGS)) cfg.lang = old; } catch (e) {}
+  // A setup link (?lang=zh&speed=1.25&skip=economy&from=latest) configures this device.
+  const startKey = c => (c.from === "day" ? "day:" + c.day : c.from);
+  const startBefore = startKey(cfg);
+  const q = new URLSearchParams(location.search);
+  if (q.has("lang")) cfg.lang = q.get("lang") === "zh" ? "zh" : "en";
+  if (q.has("speed") && SPEEDS.includes(+q.get("speed"))) cfg.speed = +q.get("speed");
+  if (q.has("skip")) cfg.skip = q.get("skip").split(",").filter(Boolean);
+  if (q.has("from")) {
+    const f = q.get("from");
+    if (/^\d{4}-\d{2}-\d{2}$/.test(f)) { cfg.from = "day"; cfg.day = f; } else if (f === "latest" || f === "resume") cfg.from = f;
+  }
+  write(SETTINGS, cfg);
+  if (cfg.from === "day" && startKey(cfg) !== startBefore) write(POS, { d: cfg.day, t: 0, done: false });
+  // One-time fix for devices that chose a start day before it reset the listening spot.
+  try {
+    if (!localStorage.getItem("dp-fix-start-v1")) {
+      if (cfg.from === "day" && cfg.day && read(POS, { d: "" }).d > cfg.day) write(POS, { d: cfg.day, t: 0, done: false });
+      localStorage.setItem("dp-fix-start-v1", "1");
+    }
+  } catch (e) {}
+
+  const DAY_LINK = /(?:^|\/)(\d{4}-\d{2}-\d{2})\.html$/;
+  const fromPath = location.pathname.match(DAY_LINK);
+  let pageDay = main.dataset.day || (fromPath && fromPath[1]) || "";
+
+  // ---------- markup ----------
+  const I = {
+    play: '<path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/>',
+    pause: '<rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/>',
+    back: '<path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><text x="12" y="16.5" font-size="7" font-weight="700" text-anchor="middle" font-family="system-ui,sans-serif">15</text>',
+    next: '<path d="M5 6.2v11.6a.8.8 0 0 0 1.2.7L15 13v4.5a1 1 0 0 0 2 0v-11a1 1 0 0 0-2 0V11L6.2 5.5a.8.8 0 0 0-1.2.7z"/>',
+    tune: '<path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/>',
+  };
+  const svg = (k, s = 24) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" fill="currentColor" aria-hidden="true">${I[k]}</svg>`;
+
+  const style = document.createElement("style");
+  style.textContent = `
+.controls{display:block!important;margin:0!important;gap:0!important}
+.controls>:not(.dp){display:none!important}
+.say,#briefing,#say-all,#say-lang{display:none!important}
+.dp{width:100%;max-width:100%;min-width:0;box-sizing:border-box;overflow:hidden;overflow-wrap:anywhere;--dp-bg:color-mix(in srgb,var(--ink) 6%,var(--paper));font-family:var(--sans);color:var(--ink);margin:-1.5rem 0 2rem;
+  background:var(--dp-bg);border-radius:22px;padding:1.1rem 1.1rem 1rem}
+.dp[hidden]{display:none}
+.dp-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem;min-height:2.75rem}
+.dp-kicker,.dp-sub{min-width:0}
+.dp-kicker{font:600 .78rem/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0}
+.dp-icon{display:grid;place-items:center;width:2.75rem;height:2.75rem;border:0;border-radius:999px;background:transparent;color:var(--muted);cursor:pointer;padding:0}
+.dp-icon:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.dp-title{font:600 clamp(1.3rem,5.2vw,1.65rem)/1.25 var(--sans);margin:.15rem 0 .35rem;
+  display:block;max-height:3.75em;overflow:hidden;overflow-wrap:anywhere}
+.dp-title.zh{font-family:var(--zh)}
+.dp-sub{font:400 .95rem/1.45 var(--sans);color:var(--muted);margin:0}
+.dp-bar{height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 12%,transparent);margin:1rem 0 .35rem;overflow:hidden}
+.dp-bar i{display:block;height:100%;width:0;background:var(--ink);border-radius:2px;transition:width .4s linear}
+.dp-times{display:flex;justify-content:space-between;font:500 .8rem/1 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.dp-row{display:flex;align-items:center;justify-content:center;gap:clamp(1.25rem,8vw,2.75rem);margin:.9rem 0 .2rem}
+.dp-btn{display:grid;place-items:center;border:0;cursor:pointer;color:var(--ink);background:transparent;border-radius:999px;padding:0;
+  width:3.75rem;height:3.75rem;-webkit-tap-highlight-color:transparent}
+.dp-btn:active{transform:scale(.94)}
+.dp-btn.dp-main{width:5.25rem;height:5.25rem;background:var(--ink);color:var(--paper);box-shadow:0 6px 18px color-mix(in srgb,var(--ink) 22%,transparent)}
+.dp-btn:disabled{opacity:.35;cursor:default}
+.dp button:focus-visible,.dp-mini button:focus-visible,.dp-sheet :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dp-mini{position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:calc(.75rem + env(safe-area-inset-bottom,0px));
+  width:min(46rem,calc(100% - 1.5rem));display:flex;align-items:center;gap:.5rem;padding:.45rem .45rem .45rem 1.1rem;
+  background:var(--ink);color:var(--paper);border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25);font-family:var(--sans)}
+.dp-mini[hidden]{display:none}
+.dp-mini p{flex:1;min-width:0;margin:0;font:600 .95rem/1.3 var(--sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dp-mini .dp-btn{color:var(--paper);width:3.25rem;height:3.25rem}
+body.dp-docked main{padding-bottom:7rem}
+li.dp-now{position:relative}
+li.dp-now::before{content:"";position:absolute;left:-1.6rem;top:.55rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--accent,var(--ink))}
+.dp-story{display:inline-flex;align-items:center;gap:.35rem;margin-top:.5rem;border:1px solid var(--rule);border-radius:999px;
+  padding:.3rem .8rem .3rem .6rem;background:transparent;color:var(--muted);font:500 .8rem/1.2 var(--sans);cursor:pointer}
+.dp-story:hover{color:var(--ink);border-color:var(--muted)}
+nav.days{display:flex;justify-content:space-between;gap:1rem;margin:.25rem 0 1rem;font:500 .9rem/1.4 var(--sans)}
+nav.days a{color:var(--muted)}
+main.swapping{opacity:.5;transition:opacity .15s}
+.dp-sheet{border:0;padding:0;width:min(30rem,100%);max-height:92vh;margin:auto auto 0;border-radius:22px 22px 0 0;
+  background:var(--paper);color:var(--ink);font-family:var(--sans)}
+@media (min-width:700px){.dp-sheet{margin:auto;border-radius:22px}}
+.dp-sheet::backdrop{background:rgba(0,0,0,.45)}
+.dp-sheet form{padding:1.25rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom,0px))}
+.dp-sheet h3{font:600 1.2rem/1.3 var(--sans);margin:0 0 1rem}
+.dp-sheet fieldset{border:0;margin:0 0 1.25rem;padding:0}
+.dp-sheet legend{font:600 .78rem/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem;padding:0}
+.dp-seg{display:flex;gap:.4rem;flex-wrap:wrap}
+.dp-seg label,.dp-opt{position:relative;cursor:pointer}
+.dp-seg input,.dp-opt input{position:absolute;opacity:0;pointer-events:none}
+.dp-seg span{display:block;min-width:3.25rem;text-align:center;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--rule);font:500 .95rem/1.2 var(--sans)}
+.dp-seg input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dp-seg input:focus-visible+span,.dp-opt input:focus-visible+span{outline:3px solid var(--ink);outline-offset:2px}
+.dp-opt{display:block;margin:0 0 .4rem}
+.dp-opt span{display:block;padding:.7rem .9rem;border-radius:14px;border:1px solid var(--rule);font:500 .95rem/1.3 var(--sans)}
+.dp-opt small{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:.1rem}
+.dp-opt input:checked+span{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.dp-sheet select{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:.5rem .6rem;margin:.4rem 0 0 .2rem}
+.dp-skip span{text-decoration:none}
+.dp-skip input:not(:checked)+span{color:var(--muted);text-decoration:line-through}
+.dp-link{display:flex;gap:.5rem;align-items:center}
+.dp-link{flex-wrap:wrap}
+.dp-pod{font:600 .95rem/1 var(--sans);border-radius:999px;padding:.75rem 1.1rem;background:var(--ink);color:var(--paper);text-decoration:none}
+.dp-link button,.dp-done{font:600 .95rem/1 var(--sans);border-radius:999px;padding:.75rem 1.1rem;cursor:pointer;border:1px solid var(--rule);background:transparent;color:var(--ink)}
+.dp-done{display:block;width:100%;margin-top:.5rem;background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dp-note{font-size:.82rem;color:var(--muted);margin:.4rem 0 0}`;
+  document.head.append(style);
+
+  const card = document.createElement("div");
+  card.className = "dp";
+  card.hidden = true;
+  card.innerHTML = `
+<div class="dp-top"><p class="dp-kicker"></p>
+<button class="dp-icon dp-open" type="button" aria-label="Listening settings">${svg("tune")}</button></div>
+<p class="dp-title"></p>
+<p class="dp-sub"></p>
+<div class="dp-bar" aria-hidden="true"><i></i></div>
+<div class="dp-times"><span class="dp-at"></span><span class="dp-left"></span></div>
+<div class="dp-row">
+<button class="dp-btn dp-back" type="button" aria-label="Back 15 seconds">${svg("back", 30)}</button>
+<button class="dp-btn dp-main dp-toggle" type="button" aria-label="Play">${svg("play", 38)}</button>
+<button class="dp-btn dp-next" type="button" aria-label="Next story">${svg("next", 30)}</button>
+</div>`;
+  controls.replaceChildren(card);
+  controls.hidden = false;
+  const headerEl = main.querySelector("header");
+  if (headerEl) headerEl.prepend(controls);   // Play is the first thing on every page
+
+  const mini = document.createElement("div");
+  mini.className = "dp-mini";
+  mini.hidden = true;
+  mini.innerHTML = `<p></p>
+<button class="dp-btn dp-toggle" type="button" aria-label="Play">${svg("play", 28)}</button>
+<button class="dp-btn dp-next" type="button" aria-label="Next story">${svg("next", 26)}</button>`;
+  document.body.append(mini);
+
+  const $ = s => card.querySelector(s);
+  const audio = new Audio();
+  audio.preload = "none";
+  audio.setAttribute("playsinline", "");
+  audio.hidden = true;
+  document.body.append(audio);   // iOS handles lock-screen audio more reliably for attached elements
+
+  // ---------- data ----------
+  let days = [];           // manifest, oldest first
+  let qi = -1;             // index of the day loaded in `audio`
+  let segs = [];           // [{t, id, sec}] for the loaded track, in order
+  let curSeg = null;
+  let caughtUp = false;
+  let pendingSeek = null;
+  const fmtDay = d => new Date(d + "T12:00:00").toLocaleDateString(cfg.lang === "zh" ? "zh-CN" : undefined, { weekday: "short", month: "short", day: "numeric" });
+  const mmss = s => { s = Math.max(0, Math.round(s || 0)); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`; };
+  const lang = () => cfg.lang;
+  const trackLang = day => (day[lang()] ? lang() : "en");
+  const position = () => read(POS, { d: "", t: 0, done: false });
+
+  function segsOf(day) {
+    const L = trackLang(day), at = (day.at || {})[L] || {};
+    const secs = (day.s || []).map(x => x[0]);
+    return Object.entries(at).map(([id, t]) => {
+      const m = id.match(/^s(\d+)-\d+$/);
+      return { t, id, sec: id === "top" ? null : m ? secs[+m[1]] : id };
+    }).sort((a, b) => a.t - b.t);
+  }
+  const included = s => !s || s.sec == null || !cfg.skip.includes(s.sec);
+  const segAt = t => { let c = segs[0] || null; for (const s of segs) { if (s.t <= t + 0.05) c = s; else break; } return c; };
+  function label(day, seg) {
+    if (!day) return "";
+    if (!seg || seg.id === "top") return lang() === "zh" ? "今日反思" : "Today's reflection";
+    const t = (day.t || {})[seg.id];
+    if (t) return (lang() === "zh" && t[1]) || t[0];
+    const s = (day.s || []).find(x => x[0] === seg.id);
+    return s ? ((lang() === "zh" && s[2]) || s[1]) : "";
+  }
+  const sectionName = (day, seg) => {
+    const s = seg && (day.s || []).find(x => x[0] === seg.sec);
+    return s ? ((lang() === "zh" && s[2]) || s[1]) : "";
+  };
+
+  // Where one tap of Play should start.
+  function plan() {
+    if (!days.length) return null;
+    const last = days.length - 1;
+    const floor = cfg.from === "latest" ? last
+      : cfg.from === "day" ? Math.max(0, days.findIndex(x => x.d >= cfg.day) < 0 ? last : days.findIndex(x => x.d >= cfg.day))
+      : 0;
+    const p = position();
+    const pi = days.findIndex(x => x.d === p.d);
+    if (pi >= floor && pi >= 0) {
+      if (!p.done) return { i: pi, t: p.t };
+      if (pi < last) return { i: pi + 1, t: 0 };
+      return { i: last, t: 0, caughtUp: true };
+    }
+    if (cfg.from === "resume" && pi < 0) return { i: last, t: 0 };
+    return { i: floor, t: 0 };
+  }
+  function minutesFrom(i, t) {
+    let s = 0;
+    for (let k = i; k < days.length; k++) s += ((days[k].dur || {})[trackLang(days[k])] || 0) - (k === i ? t : 0);
+    return Math.max(1, Math.round(s / 60));
+  }
+
+  // ---------- rendering ----------
+  const playing = () => !audio.paused && !audio.ended;
+  function paint() {
+    const p = qi >= 0 ? { i: qi, t: audio.currentTime } : plan();
+    if (!p) { card.hidden = true; return; }
+    card.hidden = false;
+    const day = days[p.i];
+    const active = qi >= 0;
+    const title = $(".dp-title");
+    title.classList.toggle("zh", lang() === "zh");
+    const left = days.length - 1 - p.i;
+    const more = left ? (lang() === "zh" ? `之后还有 ${left} 天` : `then ${left} more day${left > 1 ? "s" : ""}`) : "";
+    if (active && curSeg) {
+      $(".dp-kicker").textContent = [fmtDay(day.d), sectionName(day, curSeg)].filter(Boolean).join(" · ");
+      title.textContent = label(day, curSeg);
+      $(".dp-sub").textContent = more ? (lang() === "zh" ? `${more}，直到最新` : `${more[0].toUpperCase() + more.slice(1)} to the latest`) : (lang() === "zh" ? "最新一期" : "Latest briefing");
+    } else {
+      caughtUp = !!(p && p.caughtUp);
+      const n = days.length - p.i;
+      $(".dp-kicker").textContent = caughtUp ? (lang() === "zh" ? "已全部收听" : "All caught up")
+        : p.t > 5 ? (lang() === "zh" ? "继续收听" : "Pick up where you left off") : (lang() === "zh" ? "接下来" : "Up next");
+      title.textContent = caughtUp ? (lang() === "zh" ? "再听一遍最新简报" : "Replay the latest briefing")
+        : n > 1 ? (lang() === "zh" ? `${n} 期简报待听` : `${n} briefings to catch up on`) : fmtDay(day.d);
+      const range = n > 1 ? `${fmtDay(day.d)} → ${fmtDay(days[days.length - 1].d)}` : (lang() === "zh" ? "最新一期" : "Latest briefing");
+      const bits = [range, `${lang() === "zh" ? "约" : "about"} ${minutesFrom(p.i, p.t)} min`,
+                    lang() === "zh" ? "中文" : "English", `${cfg.speed}×`];
+      if (cfg.skip.length) bits.push(lang() === "zh" ? `跳过 ${cfg.skip.length} 个栏目` : `skipping ${cfg.skip.length} section${cfg.skip.length > 1 ? "s" : ""}`);
+      $(".dp-sub").textContent = bits.join(" · ");
+    }
+    const dur = audio.duration || (day.dur || {})[trackLang(day)] || 0;
+    const t = active ? audio.currentTime : p.t;
+    $(".dp-bar i").style.width = dur ? `${Math.min(100, 100 * t / dur)}%` : "0";
+    $(".dp-at").textContent = active || t ? mmss(t) : "";
+    $(".dp-left").textContent = dur && (active || t) ? `-${mmss(dur - t)}` : "";
+    const isPlaying = playing();
+    document.querySelectorAll(".dp-toggle").forEach(b => {
+      b.innerHTML = svg(isPlaying ? "pause" : "play", b.classList.contains("dp-main") ? 38 : 28);
+      b.setAttribute("aria-label", isPlaying ? "Pause" : "Play");
+    });
+    document.querySelectorAll(".dp-next").forEach(b => { b.disabled = !active; });
+    $(".dp-back").disabled = !active;
+    mini.querySelector("p").textContent = active && curSeg ? label(day, curSeg) : "";
+    highlight();
+  }
+  function highlight() {
+    document.querySelectorAll("li.dp-now").forEach(li => li.classList.remove("dp-now"));
+    if (qi >= 0 && curSeg && days[qi].d === pageDay) {
+      const li = document.querySelector(`li[data-id="${curSeg.id}"]`);
+      if (li) li.classList.add("dp-now");
+    }
+  }
+  // Mini player whenever the big card is scrolled away during playback.
+  let cardVisible = true;
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(es => { cardVisible = es[0].isIntersecting; dock(); }).observe(card);
+  }
+  function dock() {
+    const show = qi >= 0 && !cardVisible && !audio.ended;
+    mini.hidden = !show;
+    document.body.classList.toggle("dp-docked", show);
+  }
+
+  // ---------- playback ----------
+  function load(i, t, autoplay) {
+    const day = days[i], src = day[trackLang(day)];
+    const followPage = qi < 0 || days[qi].d === pageDay;   // the page shows the day being played
+    qi = i;
+    segs = segsOf(day);
+    pendingSeek = t;
+    if ((audio.getAttribute("src") || "").split("#")[0] !== src) { audio.src = src; audio.load(); }
+    else if (audio.readyState >= 1) applySeek();
+    audio.playbackRate = audio.defaultPlaybackRate = cfg.speed;
+    curSeg = segAt(t || 0);
+    if (autoplay) audio.play().catch(() => {});
+    meta();
+    if (followPage && day.d !== pageDay) go(day.d, true);
+    paint();
+  }
+  function applySeek() {
+    if (pendingSeek == null) return;
+    let t = pendingSeek;
+    pendingSeek = null;
+    const s = segAt(t);
+    if (!included(s)) { const n = segs.find(x => x.t > t && included(x)); if (n) t = n.t; }
+    try { audio.currentTime = t; } catch (e) {}
+  }
+  audio.addEventListener("loadedmetadata", () => { audio.playbackRate = cfg.speed; applySeek(); paint(); });
+
+  function start() {
+    const p = plan();
+    if (!p) return;
+    if (p.caughtUp) write(POS, { d: days[p.i].d, t: 0, done: false });
+    load(p.i, p.t, true);
+  }
+  // iOS can drop the audio output while paused from the lock screen, so "play"
+  // resumes silently. After any real pause, rebuild the stream at the same second.
+  let pausedAt = 0;
+  function resume() {
+    if (qi < 0) return start();
+    if (pausedAt && Date.now() - pausedAt > 1500 && audio.getAttribute("src")) {
+      const t = audio.currentTime, day = days[qi];
+      pendingSeek = t;
+      audio.src = `${day[trackLang(day)]}#t=${t.toFixed(1)}`;
+      audio.playbackRate = audio.defaultPlaybackRate = cfg.speed;
+    }
+    audio.play().catch(() => {});
+  }
+  function toggle() {
+    if (qi < 0) return start();
+    if (audio.paused) resume(); else audio.pause();
+  }
+  function endDay() {
+    write(POS, { d: days[qi].d, t: 0, done: true });
+    if (qi + 1 < days.length) return load(qi + 1, 0, true);
+    audio.pause();
+    qi = -1; curSeg = null;
+    paint(); dock();
+  }
+  function nextStory() {
+    if (qi < 0) return;
+    const now = audio.currentTime;
+    const n = segs.find(s => s.t > now + 0.5 && included(s));
+    if (n) audio.currentTime = n.t; else endDay();
+  }
+  function prevStory() {
+    if (qi < 0) return;
+    const now = audio.currentTime, cur = segAt(now);
+    if (cur && now - cur.t > 3) { audio.currentTime = cur.t; return; }
+    const before = segs.filter(s => cur && s.t < cur.t && included(s));
+    if (before.length) audio.currentTime = before[before.length - 1].t;
+    else if (qi > 0) { const prev = segsOf(days[qi - 1]).filter(included); load(qi - 1, prev.length ? prev[prev.length - 1].t : 0, true); }
+    else audio.currentTime = 0;
+  }
+  const seekBy = d => { if (qi >= 0) audio.currentTime = Math.max(0, Math.min((audio.duration || 1e9) - 0.5, audio.currentTime + d)); };
+
+  let lastSave = 0;
+  audio.addEventListener("timeupdate", () => {
+    if (qi < 0 || pendingSeek != null) return;   // reloading: don't record the brief 0:00
+    position2LockScreen();
+    const s = segAt(audio.currentTime);
+    if (!included(s)) {   // skipped section: jump past it
+      const n = segs.find(x => x.t > s.t && included(x));
+      if (n) audio.currentTime = n.t; else endDay();
+      return;
+    }
+    if (s !== curSeg) { curSeg = s; meta(); }
+    if (Math.abs(audio.currentTime - lastSave) > 4) {
+      lastSave = audio.currentTime;
+      write(POS, { d: days[qi].d, t: Math.max(0, audio.currentTime - 2), done: false });
+    }
+    paint();
+  });
+  audio.addEventListener("ended", endDay);
+  audio.addEventListener("play", () => {
+    pausedAt = 0;
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "playing";
+    paint(); dock();
+  });
+  audio.addEventListener("pause", () => {
+    pausedAt = Date.now();
+    if ("mediaSession" in navigator) navigator.mediaSession.playbackState = "paused";
+    if (qi >= 0) write(POS, { d: days[qi].d, t: Math.max(0, audio.currentTime - 2), done: false });
+    paint();
+  });
+  audio.addEventListener("error", () => {
+    if (qi < 0 || !audio.getAttribute("src")) return;
+    days.splice(qi, 1);              // that day's file is gone: drop it and move on
+    const i = qi; qi = -1;
+    if (i < days.length) load(i, 0, true); else { paint(); dock(); }
+  });
+
+  let lastPos = 0;
+  function position2LockScreen() {   // keeps the lock-screen progress bar honest
+    if (!("mediaSession" in navigator) || !navigator.mediaSession.setPositionState) return;
+    if (Math.abs(audio.currentTime - lastPos) < 5 || !isFinite(audio.duration)) return;
+    lastPos = audio.currentTime;
+    try {
+      navigator.mediaSession.setPositionState({ duration: audio.duration, playbackRate: audio.playbackRate,
+                                                position: Math.min(audio.currentTime, audio.duration) });
+    } catch (e) {}
+  }
+  function meta() {
+    if (!("mediaSession" in navigator) || !window.MediaMetadata || qi < 0) return;
+    const day = days[qi];
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: label(day, curSeg) || "Daily Perspective",
+      artist: "Daily Perspective · " + fmtDay(day.d),
+      album: sectionName(day, curSeg) || "Daily Perspective",
+    });
+  }
+  if ("mediaSession" in navigator) {
+    const on = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
+    on("play", resume);
+    on("pause", () => audio.pause());
+    on("nexttrack", nextStory);        // steering-wheel / lock-screen ⏭ = next story
+    on("previoustrack", prevStory);
+    on("seekbackward", () => seekBy(-15));
+    on("seekforward", () => seekBy(30));
+  }
+
+  // ---------- buttons ----------
+  document.addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (b && b.classList.contains("dp-toggle")) return toggle();
+    if (b && b.classList.contains("dp-next")) return nextStory();
+    if (b && b.classList.contains("dp-back")) return seekBy(-15);
+    if (b && b.classList.contains("dp-open")) return openSheet();
+    if (b && b.classList.contains("dp-story")) {
+      const i = days.findIndex(x => x.d === pageDay);
+      const seg = i >= 0 && segsOf(days[i]).find(s => s.id === b.dataset.id);
+      if (seg) load(i, seg.t, true);
+      return;
+    }
+    const link = e.target.closest("nav.days a, footer a");
+    if (link && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) {
+      const m = (link.getAttribute("href") || "").match(DAY_LINK);
+      if (m) { e.preventDefault(); go(m[1], true); }
+    }
+  });
+  function storyButtons() {
+    const i = days.findIndex(x => x.d === pageDay);
+    const ids = i >= 0 ? new Set(segsOf(days[i]).map(s => s.id)) : new Set();
+    document.querySelectorAll("li[data-id]").forEach(li => {
+      if (li.querySelector(".dp-story") || !ids.has(li.dataset.id)) return;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "dp-story";
+      b.dataset.id = li.dataset.id;
+      b.innerHTML = svg("play", 14) + (lang() === "zh" ? "从这里开始播放" : "Play from here");
+      li.append(b);
+    });
+  }
+
+  // ---------- settings sheet ----------
+  const sheet = document.createElement("dialog");
+  sheet.className = "dp-sheet";
+  document.body.append(sheet);
+  const podUrl = () => new URL(lang() === "zh" ? "podcast-zh.xml" : "podcast.xml", location.href).href;
+  function openSheet() {
+    const sections = new Map();
+    days.forEach(d => (d.s || []).forEach(s => sections.set(s[0], s)));
+    const opt = (v, t, small) => `<label class="dp-opt"><input type="radio" name="from" value="${v}"${cfg.from === v ? " checked" : ""}><span>${t}${small ? `<small>${small}</small>` : ""}</span></label>`;
+    const dayOptions = days.map(d => `<option value="${d.d}"${d.d === cfg.day ? " selected" : ""}>${fmtDay(d.d)}</option>`).join("");
+    sheet.innerHTML = `<form method="dialog">
+<h3>Listening setup</h3>
+<fieldset><legend>When I press play</legend>
+${opt("resume", "Continue where I left off", "Then every newer day, until I'm caught up")}
+${opt("latest", "Latest briefing only", "Skip anything older")}
+${opt("day", "Start from a day", `<select name="day" aria-label="Start day">${dayOptions}</select>`)}
+</fieldset>
+<fieldset><legend>Language</legend><div class="dp-seg">
+<label><input type="radio" name="lang" value="en"${lang() === "en" ? " checked" : ""}><span>English</span></label>
+<label><input type="radio" name="lang" value="zh"${lang() === "zh" ? " checked" : ""}><span>中文</span></label></div></fieldset>
+<fieldset><legend>Speed</legend><div class="dp-seg">
+${SPEEDS.map(s => `<label><input type="radio" name="speed" value="${s}"${cfg.speed === s ? " checked" : ""}><span>${s}×</span></label>`).join("")}</div></fieldset>
+<fieldset><legend>Sections</legend><div class="dp-seg dp-skip">
+${[...sections.values()].map(s => `<label><input type="checkbox" name="sec" value="${s[0]}"${cfg.skip.includes(s[0]) ? "" : " checked"}><span>${s[1]}</span></label>`).join("")}</div>
+<p class="dp-note">Unchecked sections are skipped automatically.</p></fieldset>
+<fieldset><legend>In the car: use a podcast app</legend>
+<div class="dp-link"><a class="dp-pod" href="${podUrl().replace(/^https?:/, "podcast:")}">Open in Apple Podcasts</a>
+<button type="button" class="dp-copy-feed">Copy feed link</button></div>
+<p class="dp-note">Podcast apps keep playing with the screen locked, work with CarPlay and steering-wheel buttons, and download ahead so dead zones don't matter. Episodes play oldest unplayed first. Uses your language choice above.</p></fieldset>
+<fieldset><legend>Use this setup on another device</legend>
+<div class="dp-link"><button type="button" class="dp-copy">Copy setup link</button></div>
+<p class="dp-note">Open it on your phone, then Share → Add to Home Screen. After that it's one tap to open and one tap to play.</p></fieldset>
+<button class="dp-done" value="done">Done</button></form>`;
+    const f = sheet.querySelector("form");
+    // Picking a date means "start from that day", even if that option wasn't selected yet.
+    f.day.addEventListener("change", () => { f.from.value = "day"; });
+    f.addEventListener("change", () => {
+      const was = { lang: cfg.lang, start: startKey(cfg) };
+      cfg = {
+        lang: f.lang.value, speed: +f.speed.value, from: f.from.value, day: f.day.value,
+        skip: [...f.querySelectorAll('input[name="sec"]')].filter(x => !x.checked).map(x => x.value),
+      };
+      write(SETTINGS, cfg);
+      sheet.querySelector(".dp-pod").href = podUrl().replace(/^https?:/, "podcast:");
+      audio.playbackRate = audio.defaultPlaybackRate = cfg.speed;
+      if (startKey(cfg) !== was.start && cfg.from === "day") {
+        // A chosen start day means "start there": move the listening spot to it.
+        const i = days.findIndex(x => x.d >= cfg.day);
+        write(POS, { d: i >= 0 ? days[i].d : cfg.day, t: 0, done: false });
+        if (qi >= 0) { const wasPlaying = playing(); qi = -1; const p = plan(); load(p.i, p.t, wasPlaying); }
+      } else if (qi >= 0 && was.lang !== cfg.lang) {     // same story, other language
+        const id = curSeg && curSeg.id, wasPlaying = playing();
+        const seg = segsOf(days[qi]).find(s => s.id === id);
+        load(qi, seg ? seg.t : 0, wasPlaying);
+      }
+      paint();
+    });
+    sheet.querySelector(".dp-copy-feed").addEventListener("click", e => {
+      const done = () => { e.target.textContent = "Copied"; setTimeout(() => { e.target.textContent = "Copy feed link"; }, 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(podUrl()).then(done) : Promise.reject())
+        .catch(() => prompt("Copy this feed link:", podUrl()));
+    });
+    sheet.querySelector(".dp-copy").addEventListener("click", e => {
+      const u = new URL(location.href.split("?")[0].replace(/\d{4}-\d{2}-\d{2}\.html$/, ""));
+      u.search = new URLSearchParams({ lang: cfg.lang, speed: cfg.speed,
+        from: cfg.from === "day" ? cfg.day : cfg.from, ...(cfg.skip.length ? { skip: cfg.skip.join(",") } : {}) });
+      const done = () => { e.target.textContent = "Copied"; setTimeout(() => { e.target.textContent = "Copy setup link"; }, 1800); };
+      (navigator.clipboard ? navigator.clipboard.writeText(u.href).then(done) : Promise.reject())
+        .catch(() => prompt("Copy this link:", u.href));
+    });
+    if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", "");
+  }
+  sheet.addEventListener("click", e => { if (e.target === sheet) sheet.close(); });   // tap outside closes
+
+  // ---------- switching days without reloading (audio keeps playing) ----------
+  async function go(day, push) {
+    if (!day || day === pageDay) return;
+    main.classList.add("swapping");
+    try {
+      const r = await fetch(`${day}.html`, { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      const doc = new DOMParser().parseFromString(await r.text(), "text/html");
+      const newMain = doc.querySelector("main"), newHeader = newMain && newMain.querySelector("header");
+      const header = main.querySelector("header");
+      if (!newHeader || !header) throw new Error("unexpected page");
+      [...header.children].forEach(el => { if (el !== controls) el.remove(); });
+      [...newHeader.children].forEach(el => {
+        if (!el.classList.contains("controls")) header.append(document.importNode(el, true));
+      });
+      [...main.children].forEach(el => { if (el !== header) el.remove(); });
+      [...newMain.children].forEach(el => { if (el.tagName !== "HEADER") main.append(document.importNode(el, true)); });
+      pageDay = day;
+      main.dataset.day = day;
+      document.title = doc.title;
+      if (push) history.pushState({ day }, "", `${day}.html${location.search}`);
+      storyButtons();
+      paint();
+      window.scrollTo(0, 0);
+    } catch (e) {
+      location.href = `${day}.html`;
+    } finally {
+      main.classList.remove("swapping");
+    }
+  }
+  history.replaceState({ day: pageDay }, "");
+  window.addEventListener("popstate", e => { if (e.state && e.state.day) go(e.state.day, false); });
+
+  // ---------- go ----------
+  fetch("audio/index.json", { cache: "no-cache" })
+    .then(r => (r.ok ? r.json() : null))
+    .then(m => {
+      if (!m || !Array.isArray(m.days) || !m.days.length) return;
+      days = m.days;
+      storyButtons();
+      paint();
+    })
+    .catch(() => {});
+  document.addEventListener("keydown", e => {
+    if (e.code === "Space" && !/INPUT|SELECT|TEXTAREA|BUTTON/.test(document.activeElement.tagName)) { e.preventDefault(); toggle(); }
+  });
+})();
+</script>
+</body>
+</html>

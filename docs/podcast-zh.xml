@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link><language>zh-cn</language><description>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</description><itunes:summary>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</itunes:summary><itunes:author>Daily Perspective</itunes:author><itunes:image href="https://pinxiu.github.io/daily-perspective/podcast-cover.png"/><image><url>https://pinxiu.github.io/daily-perspective/podcast-cover.png</url><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link></image><itunes:category text="News"/><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:block>Yes</itunes:block><item><title>12月4日 每日视角</title><itunes:title>12月4日 每日视角</itunes:title><itunes:episode>70</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-12-04</guid><pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-12-04.html</link><description>每条关于芯片、市场或政策的新闻背后，都是在洪水中的难民营或候诊室里苦苦等待的人——他们的日常生存取决于远方做出的决定。如果看到他们的眼神，你对今天的新闻会有不同的理解吗？
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link><language>zh-cn</language><description>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</description><itunes:summary>每天的科技、世界、经济与视角简报，帮助你看见他人的处境。</itunes:summary><itunes:author>Daily Perspective</itunes:author><itunes:image href="https://pinxiu.github.io/daily-perspective/podcast-cover.png"/><image><url>https://pinxiu.github.io/daily-perspective/podcast-cover.png</url><title>每日视角</title><link>https://pinxiu.github.io/daily-perspective/</link></image><itunes:category text="News"/><itunes:explicit>false</itunes:explicit><itunes:type>serial</itunes:type><itunes:block>Yes</itunes:block><item><title>12月5日 每日视角</title><itunes:title>12月5日 每日视角</itunes:title><itunes:episode>71</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-12-05</guid><pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-12-05.html</link><description>每条新闻背后——一部被锁定的手机、一张延误的薪资支票、一场争议的投票——都有某个人在经历与你相似的不确定性。如果我们围绕他们的尊严而非你的便利来设计系统和日常，那将意味着什么？
+
+• Anthropic和OpenAI关于密码学最新进展的联合声明
+• 詹森·黄不记得了
+• 如何训练你的机器人，与Odyssey首席执行官Oliver Cameron对谈
+• OpenAI：光滑四维庞加莱猜想被证伪[PDF]
+• 英伟达在新SEC文件中指责自家管理层，黄的调查继续进行
+• OpenSSH："将默认生成的密钥类型改为ECDSA NISTP384"
+• 谷歌Play Integrity封锁替代操作系统
+• Chrome将在3月停止信任流行的HTTPS证书
+• 加州要求企业向客户提供人工支持
+• 欧洲航天局寻求独立的载人航天计划
+• 武装分子在尼日利亚中部村庄袭击中杀死至少30人
+• 也门灾难警告、以色列的UNRWA黑名单和巴布亚新几内亚骚乱：速览
+• 三名外国人在巴基斯坦矿场武装袭击中被杀，共8人丧生
+• 胡德堡袭击者的处决在最高法院拒绝延迟后即将进行
+• 冈比亚投票结束，阿达玛·巴罗寻求第三任期
+• 美联储降息决议前11月美国就业意外下降6000人
+• 英伟达股价暴跌，美国市场因持续AI担忧而滑落
+• 詹森·黄在参议院艰苦听证会上称AI芯片被走私进中国
+• 华尔街将启动全夜股票交易
+• 网络攻击后州养老金和儿童赡养费网站恢复在线</description><content:encoded><![CDATA[<p>每条新闻背后——一部被锁定的手机、一张延误的薪资支票、一场争议的投票——都有某个人在经历与你相似的不确定性。如果我们围绕他们的尊严而非你的便利来设计系统和日常，那将意味着什么？</p><ul><li>Anthropic和OpenAI关于密码学最新进展的联合声明</li><li>詹森·黄不记得了</li><li>如何训练你的机器人，与Odyssey首席执行官Oliver Cameron对谈</li><li>OpenAI：光滑四维庞加莱猜想被证伪[PDF]</li><li>英伟达在新SEC文件中指责自家管理层，黄的调查继续进行</li><li>OpenSSH：&quot;将默认生成的密钥类型改为ECDSA NISTP384&quot;</li><li>谷歌Play Integrity封锁替代操作系统</li><li>Chrome将在3月停止信任流行的HTTPS证书</li><li>加州要求企业向客户提供人工支持</li><li>欧洲航天局寻求独立的载人航天计划</li><li>武装分子在尼日利亚中部村庄袭击中杀死至少30人</li><li>也门灾难警告、以色列的UNRWA黑名单和巴布亚新几内亚骚乱：速览</li><li>三名外国人在巴基斯坦矿场武装袭击中被杀，共8人丧生</li><li>胡德堡袭击者的处决在最高法院拒绝延迟后即将进行</li><li>冈比亚投票结束，阿达玛·巴罗寻求第三任期</li><li>美联储降息决议前11月美国就业意外下降6000人</li><li>英伟达股价暴跌，美国市场因持续AI担忧而滑落</li><li>詹森·黄在参议院艰苦听证会上称AI芯片被走私进中国</li><li>华尔街将启动全夜股票交易</li><li>网络攻击后州养老金和儿童赡养费网站恢复在线</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-12-05.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-12-05-zh.mp3" length="1784163" type="audio/mpeg"/><itunes:duration>446</itunes:duration></item><item><title>12月4日 每日视角</title><itunes:title>12月4日 每日视角</itunes:title><itunes:episode>70</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-12-04</guid><pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-12-04.html</link><description>每条关于芯片、市场或政策的新闻背后，都是在洪水中的难民营或候诊室里苦苦等待的人——他们的日常生存取决于远方做出的决定。如果看到他们的眼神，你对今天的新闻会有不同的理解吗？
 
 • 沃伦称黄仁勋向国会撒谎，应被起诉
 • 阻止AI失控的最大障碍是计算成本
@@ -512,30 +533,4 @@
 • 他们的眼睛
 • 有条不紊/易变
 • 英国医疗工作者因埃博拉从刚果民主共和国撤离至英国
-• 超越部落主义的选举</description><content:encoded><![CDATA[<p>每一次停机、判决或算法背后，都是某个人的劳动或自由——牧场主人、罢工工人、被监禁的活动人士。今天是谁的无形努力或冒险让你的便利成为可能？</p><ul><li>Grimes将主演一部即将上映的AI电影</li><li>OpenAI称其新网络安全模型更善于不入侵其他公司</li><li>Axiom Math想要将AI垃圾内容挡在数学之外</li><li>Dropbox以3.5亿美元收购Tigris Data以加强其AI基础设施</li><li>AI繁荣背后隐藏的供应链成本</li><li>Alpine Linux安全公告：OpenSSH服务器密码认证绕过</li><li>黑客利用iOS和Android漏洞感染手机</li><li>台湾罕见罢工揭露全球AI热潮下的劳资不满</li><li>VMware发布vSphere Express虚拟化解决方案，支持最多128个核心</li><li>AMD创纪录季度：数据中心业务翻倍，游戏业务暴跌</li><li>随着战争对水和卫生设施的袭击增加两倍多，儿童面临风险</li><li>两种新埃博拉疫苗将加入刚果民主共和国临床试验</li><li>加沙举办悼念1000多名阵亡运动员的锦标赛决赛</li><li>香港民主抗争人士黄之锋被判监禁10年</li><li>耶路撒冷日报：希伯伦定居者暴动</li><li>利率上调至4%，创三年多来首次上升</li><li>首次购房者仍然稀少，但创纪录比例的他们用现金支付</li><li>债务缠身的大亨困扰中国银行系统</li><li>食品、燃料和税收——民主党人真的能降低生活成本吗？</li><li>英镑升至脱欧公投以来的最高水平</li><li>自闭症人士担任牛仔和向导的蒙大拿牧场</li><li>他们的眼睛</li><li>有条不紊/易变</li><li>英国医疗工作者因埃博拉从刚果民主共和国撤离至英国</li><li>超越部落主义的选举</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-11-05.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-11-05-zh.mp3" length="2144235" type="audio/mpeg"/><itunes:duration>536</itunes:duration></item><item><title>11月4日 每日视角</title><itunes:title>11月4日 每日视角</itunes:title><itunes:episode>40</itunes:episode><itunes:episodeType>full</itunes:episodeType><guid isPermaLink="false">daily-perspective-zh-2026-11-04</guid><pubDate>Wed, 04 Nov 2026 10:00:00 +0000</pubDate><link>https://pinxiu.github.io/daily-perspective/2026-11-04.html</link><description>在每一次数据中心抗议、加密货币盗窃案和停火头条新闻的背后，都是人们在努力保护一些脆弱的东西——家园、积蓄、安全。在你信任那些决定你生活的系统之前，你需要什么？
-
-• 数据中心在中期选举中失利
-• 谷歌因威胁对限制AI的学校关闭搜索服务而遭到抵制
-• Anthropic正在开发一套验证AI模型身份的系统
-• OpenAI称ChatGPT搜索正在追赶谷歌
-• 优步上季度仅通过AI代理完成了4次打车订单
-• 朝鲜伪造求职面试导致63亿美元币安盗窃案
-• 谷歌瓦解了一个秘密操控130万台安卓电视盒的僵尸网络
-• 乌克兰无人机袭击促使俄罗斯仓促规划地下数据中心
-• 加州反击特朗普政府要求废除州宽带法律的"荒谬"要求
-• 《纽约时报》要求Brave浏览器关闭其付费墙屏蔽功能并终止与AI公司的交易
-• "这与政治无关，这关乎人"：联合国警告苏丹致命无人机袭击的影响
-• 联合国机构报告：阿富汗儿童受教育之路日益狭窄
-• 国际援助不应向哥伦比亚新的军事化现实妥协
-• 乌克兰袭击造成俄罗斯别尔哥罗德地区三人死亡
-• 以色列的巴勒斯坦公民在选举成功后面临恐吓
-• Poundland母公司紧急磋商，这家零售商濒临倒闭
-• 美国租房者正陷入严重困境
-• Canva在"我们最艰难的一年"之后宣布大规模裁员
-• 英国与欧盟就取消脱欧食品出口繁琐手续达成初步协议
-• 在汽车金融风波结束前，车主或将获得赔偿方案
-• 这位反极端主义专家正在建立我们的同理心能力
-• 一位非洲女性主义者能办一场白色婚礼吗？这很复杂 | 帕申丝·阿库姆
-• 镜头背后的女性："我很早就明白自己注定要成为什么：妻子、厨师、家庭的守护者"
-• 亚马逊的煤矿里的金丝雀：一条热带鱼能告诉我们什么关于气候剧变的信息
-• 宛如外星生物</description><content:encoded><![CDATA[<p>在每一次数据中心抗议、加密货币盗窃案和停火头条新闻的背后，都是人们在努力保护一些脆弱的东西——家园、积蓄、安全。在你信任那些决定你生活的系统之前，你需要什么？</p><ul><li>数据中心在中期选举中失利</li><li>谷歌因威胁对限制AI的学校关闭搜索服务而遭到抵制</li><li>Anthropic正在开发一套验证AI模型身份的系统</li><li>OpenAI称ChatGPT搜索正在追赶谷歌</li><li>优步上季度仅通过AI代理完成了4次打车订单</li><li>朝鲜伪造求职面试导致63亿美元币安盗窃案</li><li>谷歌瓦解了一个秘密操控130万台安卓电视盒的僵尸网络</li><li>乌克兰无人机袭击促使俄罗斯仓促规划地下数据中心</li><li>加州反击特朗普政府要求废除州宽带法律的&quot;荒谬&quot;要求</li><li>《纽约时报》要求Brave浏览器关闭其付费墙屏蔽功能并终止与AI公司的交易</li><li>&quot;这与政治无关，这关乎人&quot;：联合国警告苏丹致命无人机袭击的影响</li><li>联合国机构报告：阿富汗儿童受教育之路日益狭窄</li><li>国际援助不应向哥伦比亚新的军事化现实妥协</li><li>乌克兰袭击造成俄罗斯别尔哥罗德地区三人死亡</li><li>以色列的巴勒斯坦公民在选举成功后面临恐吓</li><li>Poundland母公司紧急磋商，这家零售商濒临倒闭</li><li>美国租房者正陷入严重困境</li><li>Canva在&quot;我们最艰难的一年&quot;之后宣布大规模裁员</li><li>英国与欧盟就取消脱欧食品出口繁琐手续达成初步协议</li><li>在汽车金融风波结束前，车主或将获得赔偿方案</li><li>这位反极端主义专家正在建立我们的同理心能力</li><li>一位非洲女性主义者能办一场白色婚礼吗？这很复杂 | 帕申丝·阿库姆</li><li>镜头背后的女性：&quot;我很早就明白自己注定要成为什么：妻子、厨师、家庭的守护者&quot;</li><li>亚马逊的煤矿里的金丝雀：一条热带鱼能告诉我们什么关于气候剧变的信息</li><li>宛如外星生物</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-11-04.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-11-04-zh.mp3" length="2909100" type="audio/mpeg"/><itunes:duration>727</itunes:duration></item></channel></rss>
+• 超越部落主义的选举</description><content:encoded><![CDATA[<p>每一次停机、判决或算法背后，都是某个人的劳动或自由——牧场主人、罢工工人、被监禁的活动人士。今天是谁的无形努力或冒险让你的便利成为可能？</p><ul><li>Grimes将主演一部即将上映的AI电影</li><li>OpenAI称其新网络安全模型更善于不入侵其他公司</li><li>Axiom Math想要将AI垃圾内容挡在数学之外</li><li>Dropbox以3.5亿美元收购Tigris Data以加强其AI基础设施</li><li>AI繁荣背后隐藏的供应链成本</li><li>Alpine Linux安全公告：OpenSSH服务器密码认证绕过</li><li>黑客利用iOS和Android漏洞感染手机</li><li>台湾罕见罢工揭露全球AI热潮下的劳资不满</li><li>VMware发布vSphere Express虚拟化解决方案，支持最多128个核心</li><li>AMD创纪录季度：数据中心业务翻倍，游戏业务暴跌</li><li>随着战争对水和卫生设施的袭击增加两倍多，儿童面临风险</li><li>两种新埃博拉疫苗将加入刚果民主共和国临床试验</li><li>加沙举办悼念1000多名阵亡运动员的锦标赛决赛</li><li>香港民主抗争人士黄之锋被判监禁10年</li><li>耶路撒冷日报：希伯伦定居者暴动</li><li>利率上调至4%，创三年多来首次上升</li><li>首次购房者仍然稀少，但创纪录比例的他们用现金支付</li><li>债务缠身的大亨困扰中国银行系统</li><li>食品、燃料和税收——民主党人真的能降低生活成本吗？</li><li>英镑升至脱欧公投以来的最高水平</li><li>自闭症人士担任牛仔和向导的蒙大拿牧场</li><li>他们的眼睛</li><li>有条不紊/易变</li><li>英国医疗工作者因埃博拉从刚果民主共和国撤离至英国</li><li>超越部落主义的选举</li></ul><p><a href="https://pinxiu.github.io/daily-perspective/2026-11-05.html">阅读全文</a></p>]]></content:encoded><enclosure url="https://pinxiu.github.io/daily-perspective/audio/2026-11-05-zh.mp3" length="2144235" type="audio/mpeg"/><itunes:duration>536</itunes:duration></item></channel></rss>
